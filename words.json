@@ -823,6 +823,24 @@
         { "id": "refill-station", "word": "refill station", "ipa": "/ˈriːfɪl ˌsteɪʃn/", "pos": "名詞片語", "zh": "加水站；補水站", "example": "The office can let staff fill a bottle at a refill station downstairs.", "example_zh": "公司可以讓職員喺樓下嘅加水站注滿水樽。", "say": "refill station", "accept": [ "refill stations", "refill-station" ] },
         { "id": "throw-away", "word": "throw away", "ipa": "/ˌθrəʊ əˈweɪ/", "pos": "動詞片語", "zh": "扔掉；丟棄", "example": "They should keep carrying both items, and they should not throw a usable bag away.", "example_zh": "佢哋應該繼續帶住兩樣嘢，而且唔應該將仲用得嘅袋子扔掉。", "say": "throw away", "accept": [ "throw-away", "threw away", "thrown away", "throwing away", "throws away" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-11-29 · Recycling Points",
+      "added": "2026-11-29",
+      "words": [
+        { "id": "glass-jar", "word": "glass jar", "ipa": "/ɡlɑːs dʒɑː/", "pos": "名詞片語", "zh": "玻璃瓶；玻璃罐", "example": "Clean paper, plastic bottles and glass jars often sit in a box by the door.", "example_zh": "乾淨嘅紙張、膠樽同玻璃瓶，好多時會放喺門口一個盒度。", "say": "glass jar", "accept": [ "glass jars", "glass-jar" ] },
+        { "id": "rubbish-bag", "word": "rubbish bag", "ipa": "/ˈrʌbɪʃ bæɡ/", "pos": "名詞片語", "zh": "垃圾袋", "example": "Even though a mixed rubbish bag feels quicker on a busy night, careful sorting becomes a useful habit.", "example_zh": "即使喺忙碌嘅夜晚，一個混合垃圾袋感覺更快，仔細分類會變成一個有用嘅習慣。", "say": "rubbish bag", "accept": [ "rubbish bags", "rubbish-bag" ] },
+        { "id": "sorting", "word": "sorting", "ipa": "/ˈsɔːtɪŋ/", "pos": "名詞", "zh": "分類；整理", "example": "Even though a mixed rubbish bag feels quicker on a busy night, careful sorting becomes a useful habit.", "example_zh": "即使喺忙碌嘅夜晚，一個混合垃圾袋感覺更快，仔細分類會變成一個有用嘅習慣。", "accept": [ "sortings" ] },
+        { "id": "recycling-point", "word": "recycling point", "ipa": "/rɪˈsaɪklɪŋ pɔɪnt/", "pos": "名詞片語", "zh": "回收點", "example": "What can a busy adult take to a community recycling point after work?", "example_zh": "一個忙碌嘅成年人，放工之後可以帶啲乜去社區回收點？", "say": "recycling point", "accept": [ "recycling points", "recycling-point" ] },
+        { "id": "bin", "word": "bin", "ipa": "/bɪn/", "pos": "名詞", "zh": "垃圾桶；垃圾箱", "example": "A resident does not throw clean bottles into the ordinary bin downstairs.", "example_zh": "住戶並唔會將乾淨嘅瓶子扔進樓下嗰個普通垃圾桶。", "accept": [ "bins" ] },
+        { "id": "estate", "word": "estate", "ipa": "/ɪˈsteɪt/", "pos": "名詞", "zh": "屋邨；住宅區", "example": "Does a recycling point still help when the estate already has colour-coded bins?", "example_zh": "當屋邨已經有顏色分類垃圾桶嘅時候，回收點係咪仍然有用？", "accept": [ "estates" ] },
+        { "id": "colour-coded", "word": "colour-coded", "ipa": "/ˌkʌləˈkəʊdɪd/", "pos": "形容詞", "zh": "用顏色編碼／分類嘅", "example": "Does a recycling point still help when the estate already has colour-coded bins?", "example_zh": "當屋邨已經有顏色分類垃圾桶嘅時候，回收點係咪仍然有用？", "say": "colour-coded", "accept": [ "color-coded", "colour coded", "color coded" ] },
+        { "id": "rinse", "word": "rinse", "ipa": "/rɪns/", "pos": "動詞", "zh": "沖洗", "example": "Many adults prefer rinsing a container first, because dirty items do not belong with clean paper.", "example_zh": "好多成年人都寧願先沖洗一個容器，因為污糟嘅物品並唔適合同乾淨紙張放埋一齊。", "accept": [ "rinsing", "rinsed", "rinses" ] },
+        { "id": "collection-box", "word": "collection box", "ipa": "/kəˈlekʃn bɒks/", "pos": "名詞片語", "zh": "回收箱；收集箱", "example": "The collection box, which has not been full for weeks, made me leave my bottles there.", "example_zh": "個回收箱已經幾個星期都未滿過，令我將瓶子留喺嗰度。", "say": "collection box", "accept": [ "collection boxes", "collection-box" ] },
+        { "id": "general-waste", "word": "general waste", "ipa": "/ˈdʒenrəl weɪst/", "pos": "名詞片語", "zh": "一般垃圾；普通廢物", "example": "Since that day I have not mixed plastic with general waste, allowing my rubbish bag to stay lighter.", "example_zh": "自從嗰日之後，我再冇將塑膠同一般垃圾撈埋一齊，令我個垃圾袋保持更輕。", "say": "general waste", "accept": [ "general-waste" ] },
+        { "id": "drop-off", "word": "drop off", "ipa": "/ˌdrɒp ˈɒf/", "pos": "動詞片語", "zh": "放下；送到", "example": "Estates can let residents drop off recyclables at a collection point near the market.", "example_zh": "屋邨可以讓住戶喺街市附近嘅收集點放下可回收物品。", "say": "drop off", "accept": [ "drop-off", "dropped off", "dropping off", "drops off", "dropoff" ] },
+        { "id": "material", "word": "material", "ipa": "/məˈtɪəriəl/", "pos": "名詞", "zh": "物料；材料", "example": "Adults can consider keeping a small box at home and avoid throwing useful materials away.", "example_zh": "成年人可以考慮喺屋企常備一個細盒，並且避免將有用嘅物料扔掉。", "accept": [ "materials" ] }
+      ]
     }
   ]
 }
