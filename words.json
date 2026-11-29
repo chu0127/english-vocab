@@ -841,6 +841,24 @@
         { "id": "drop-off", "word": "drop off", "ipa": "/ˌdrɒp ˈɒf/", "pos": "動詞片語", "zh": "放下；送到", "example": "Estates can let residents drop off recyclables at a collection point near the market.", "example_zh": "屋邨可以讓住戶喺街市附近嘅收集點放下可回收物品。", "say": "drop off", "accept": [ "drop-off", "dropped off", "dropping off", "drops off", "dropoff" ] },
         { "id": "material", "word": "material", "ipa": "/məˈtɪəriəl/", "pos": "名詞", "zh": "物料；材料", "example": "Adults can consider keeping a small box at home and avoid throwing useful materials away.", "example_zh": "成年人可以考慮喺屋企常備一個細盒，並且避免將有用嘅物料扔掉。", "accept": [ "materials" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-11-30 · English Meetings",
+      "added": "2026-11-30",
+      "words": [
+        { "id": "nervous", "word": "nervous", "ipa": "/ˈnɜːvəs/", "pos": "形容詞", "zh": "緊張嘅；不安嘅", "example": "Many working adults in Hong Kong feel nervous when a meeting suddenly turns into English.", "example_zh": "香港好多在職人士，當會議突然轉用英文嘅時候，會感到緊張。", "accept": [ "nervously", "nervousness" ] },
+        { "id": "weekly-meeting", "word": "weekly meeting", "ipa": "/ˌwiːkli ˈmiːtɪŋ/", "pos": "名詞片語", "zh": "每週會議；週會", "example": "A short weekly meeting often becomes a chance to practise a few clear sentences.", "example_zh": "一個簡短嘅每週會議，好多時會變成練習幾句清楚句子嘅機會。", "say": "weekly meeting", "accept": [ "weekly meetings", "weekly-meeting" ] },
+        { "id": "comment", "word": "comment", "ipa": "/ˈkɒment/", "pos": "名詞", "zh": "意見；發言；評論", "example": "Even though silence feels safer at first, a small comment can still help the team.", "example_zh": "即使一開始保持沉默感覺更安全，一句簡短嘅意見仍然可以幫到團隊。", "accept": [ "comments" ] },
+        { "id": "accent", "word": "accent", "ipa": "/ˈæksənt/", "pos": "名詞", "zh": "口音", "example": "A colleague does not need a perfect accent before they start speaking.", "example_zh": "同事唔需要有完美口音，先至可以開始發言。", "accept": [ "accents" ] },
+        { "id": "key-point", "word": "key point", "ipa": "/ˌkiː ˈpɔɪnt/", "pos": "名詞片語", "zh": "重點；關鍵要點", "example": "Many adults prefer preparing one key point, because they do not want to waste other people's time.", "example_zh": "好多成年人都寧願先準備一個重點，因為佢哋唔想浪費其他人嘅時間。", "say": "key point", "accept": [ "key points", "key-point" ] },
+        { "id": "figure", "word": "figure", "ipa": "/ˈfɪɡə/", "pos": "名詞", "zh": "數據；數字", "example": "Last month I did not speak in the English meeting until a teammate invited me to share a figure.", "example_zh": "上個月，直到有隊友邀請我分享一個數據，我先喺英文會議入面發言。", "accept": [ "figures" ] },
+        { "id": "bullet-point", "word": "bullet point", "ipa": "/ˈbʊlɪt pɔɪnt/", "pos": "名詞片語", "zh": "要點；項目符號要點", "example": "Adults can consider writing three bullet points and avoid reading a long script aloud.", "example_zh": "成年人可以考慮寫三個要點，並且避免大聲朗讀一篇長講稿。", "say": "bullet point", "accept": [ "bullet points", "bullet-point" ] },
+        { "id": "script", "word": "script", "ipa": "/skrɪpt/", "pos": "名詞", "zh": "講稿；稿子", "example": "Adults can consider writing three bullet points and avoid reading a long script aloud.", "example_zh": "成年人可以考慮寫三個要點，並且避免大聲朗讀一篇長講稿。", "accept": [ "scripts" ] },
+        { "id": "aloud", "word": "aloud", "ipa": "/əˈlaʊd/", "pos": "副詞", "zh": "大聲地；出聲地", "example": "Adults can consider writing three bullet points and avoid reading a long script aloud.", "example_zh": "成年人可以考慮寫三個要點，並且避免大聲朗讀一篇長講稿。" },
+        { "id": "formal", "word": "formal", "ipa": "/ˈfɔːml/", "pos": "形容詞", "zh": "正式嘅", "example": "Although a formal presentation may feel difficult, being prepared is not impossible.", "example_zh": "雖然一個正式簡報可能感覺困難，做好準備並唔係冇可能。", "accept": [ "formally", "formality" ] },
+        { "id": "rehearsal", "word": "rehearsal", "ipa": "/rɪˈhɜːsl/", "pos": "名詞", "zh": "預演；排練", "example": "A short rehearsal lets ordinary workers speak more clearly, making the message easier to follow.", "example_zh": "一次簡短嘅預演讓普通上班族講得更清楚，令信息更容易跟得上。", "accept": [ "rehearsals", "rehearse", "rehearsed", "rehearsing" ] },
+        { "id": "message", "word": "message", "ipa": "/ˈmesɪdʒ/", "pos": "名詞", "zh": "信息；內容；訊息", "example": "A short rehearsal lets ordinary workers speak more clearly, making the message easier to follow.", "example_zh": "一次簡短嘅預演讓普通上班族講得更清楚，令信息更容易跟得上。", "accept": [ "messages" ] }
+      ]
     }
   ]
 }
