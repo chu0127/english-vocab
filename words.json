@@ -859,6 +859,24 @@
         { "id": "rehearsal", "word": "rehearsal", "ipa": "/rɪˈhɜːsl/", "pos": "名詞", "zh": "預演；排練", "example": "A short rehearsal lets ordinary workers speak more clearly, making the message easier to follow.", "example_zh": "一次簡短嘅預演讓普通上班族講得更清楚，令信息更容易跟得上。", "accept": [ "rehearsals", "rehearse", "rehearsed", "rehearsing" ] },
         { "id": "message", "word": "message", "ipa": "/ˈmesɪdʒ/", "pos": "名詞", "zh": "信息；內容；訊息", "example": "A short rehearsal lets ordinary workers speak more clearly, making the message easier to follow.", "example_zh": "一次簡短嘅預演讓普通上班族講得更清楚，令信息更容易跟得上。", "accept": [ "messages" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-01 · Interview Follow-up",
+      "added": "2026-12-01",
+      "words": [
+        { "id": "follow-up", "word": "follow-up", "ipa": "/ˈfɒləʊ ʌp/", "pos": "名詞", "zh": "跟進；後續聯絡", "example": "A short thank-you email often becomes a useful follow-up after a formal meeting.", "example_zh": "一封簡短嘅感謝電郵，好多時會變成正式會面之後一次有用嘅跟進。", "accept": [ "follow up", "follow-ups", "followup" ] },
+        { "id": "thank-you-email", "word": "thank-you email", "ipa": "/ˌθæŋk juː ˈiːmeɪl/", "pos": "名詞片語", "zh": "感謝電郵", "example": "A short thank-you email often becomes a useful follow-up after a formal meeting.", "example_zh": "一封簡短嘅感謝電郵，好多時會變成正式會面之後一次有用嘅跟進。", "say": "thank-you email", "accept": [ "thank you email", "thank-you e-mail", "thank you e-mail", "thank-you emails" ] },
+        { "id": "impression", "word": "impression", "ipa": "/ɪmˈpreʃn/", "pos": "名詞", "zh": "印象", "example": "Even though waiting feels uncomfortable at first, a calm message can still leave a good impression.", "example_zh": "即使一開始等待感覺唔舒服，一則平靜嘅信息仍然可以留下好印象。", "accept": [ "impressions", "impress" ] },
+        { "id": "hiring-manager", "word": "hiring manager", "ipa": "/ˈhaɪərɪŋ ˈmænɪdʒə/", "pos": "名詞片語", "zh": "招聘經理", "example": "What should a busy adult write to the hiring manager when the interview ends?", "example_zh": "面試結束嘅時候，一個忙碌嘅成年人應該寫啲乜俾招聘經理？", "say": "hiring manager", "accept": [ "hiring managers", "hiring-manager" ] },
+        { "id": "promptly", "word": "promptly", "ipa": "/ˈprɒmptli/", "pos": "副詞", "zh": "迅速地；及時地", "example": "Many adults prefer writing a short note promptly, because they do not want to seem careless.", "example_zh": "好多成年人都寧願盡快寫一則簡短留言，因為佢哋唔想畀人覺得唔用心。", "accept": [ "prompt", "promptness" ] },
+        { "id": "shortlist", "word": "shortlist", "ipa": "/ˈʃɔːtlɪst/", "pos": "名詞", "zh": "入圍名單；最後名單", "example": "The shortlist, which has not been announced for a week, made me check my inbox every hour.", "example_zh": "個入圍名單已經一個禮拜都未公布，令我每個鐘都去查收件箱。", "accept": [ "short-list", "shortlists", "shortlisted", "short-listed" ] },
+        { "id": "inbox", "word": "inbox", "ipa": "/ˈɪnbɒks/", "pos": "名詞", "zh": "收件箱", "example": "The shortlist, which has not been announced for a week, made me check my inbox every hour.", "example_zh": "個入圍名單已經一個禮拜都未公布，令我每個鐘都去查收件箱。", "accept": [ "in-box", "inboxes" ] },
+        { "id": "outcome", "word": "outcome", "ipa": "/ˈaʊtkʌm/", "pos": "名詞", "zh": "結果；結局", "example": "Although the final outcome may feel uncertain, being patient is not impossible.", "example_zh": "雖然最後結果可能感覺未明朗，保持耐心並唔係冇可能。", "accept": [ "outcomes" ] },
+        { "id": "grateful", "word": "grateful", "ipa": "/ˈɡreɪtfl/", "pos": "形容詞", "zh": "感激嘅；感恩嘅", "example": "A short follow-up lets ordinary workers show they are grateful, making the impression clearer.", "example_zh": "一次簡短嘅跟進讓普通上班族表現到自己心存感激，令印象更加清晰。", "accept": [ "gratefully", "gratitude" ] },
+        { "id": "reflect-on", "word": "reflect on", "ipa": "/rɪˈflekt ɒn/", "pos": "動詞片語", "zh": "反思；反省", "example": "A quiet evening at home helps adults reflect on weak answers without panic.", "example_zh": "一個喺屋企嘅安靜夜晚，幫助成年人喺唔慌張嘅情況下反思較弱嘅答案。", "say": "reflect on", "accept": [ "reflecting on", "reflected on", "reflects on", "reflect upon" ] },
+        { "id": "overthink", "word": "overthink", "ipa": "/ˌəʊvəˈθɪŋk/", "pos": "動詞", "zh": "想太多；過度思考", "example": "Adults can consider sending a brief note and avoid overthinking every answer.", "example_zh": "成年人可以考慮寄一則簡短留言，並且避免對每個答案想得太多。", "accept": [ "overthinking", "overthought", "overthinks" ] },
+        { "id": "enquiry", "word": "enquiry", "ipa": "/ɪnˈkwaɪəri/", "pos": "名詞", "zh": "查詢", "example": "They should keep reviewing their notes, and they should not send a second enquiry every morning.", "example_zh": "佢哋應該繼續重睇自己嘅筆記，而且唔應該每個朝早都再寄一次查詢。", "accept": [ "enquiries", "inquiry", "inquiries" ] }
+      ]
     }
   ]
 }
