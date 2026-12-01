@@ -877,6 +877,24 @@
         { "id": "overthink", "word": "overthink", "ipa": "/ˌəʊvəˈθɪŋk/", "pos": "動詞", "zh": "想太多；過度思考", "example": "Adults can consider sending a brief note and avoid overthinking every answer.", "example_zh": "成年人可以考慮寄一則簡短留言，並且避免對每個答案想得太多。", "accept": [ "overthinking", "overthought", "overthinks" ] },
         { "id": "enquiry", "word": "enquiry", "ipa": "/ɪnˈkwaɪəri/", "pos": "名詞", "zh": "查詢", "example": "They should keep reviewing their notes, and they should not send a second enquiry every morning.", "example_zh": "佢哋應該繼續重睇自己嘅筆記，而且唔應該每個朝早都再寄一次查詢。", "accept": [ "enquiries", "inquiry", "inquiries" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-02 · Polite Exchange",
+      "added": "2026-12-02",
+      "words": [
+        { "id": "faulty", "word": "faulty", "ipa": "/ˈfɔːlti/", "pos": "形容詞", "zh": "有問題嘅；有瑕疵嘅", "example": "Many working adults in Hong Kong feel disappointed when a new product is faulty.", "example_zh": "香港好多在職人士，當一件新貨品有問題嘅時候，會覺得失望。", "accept": [ "faultier", "faultiest" ] },
+        { "id": "exchange", "word": "exchange", "ipa": "/ɪksˈtʃeɪndʒ/", "pos": "名詞", "zh": "換貨；交換", "example": "A quiet walk back to the shop often becomes the first step towards a fair exchange.", "example_zh": "靜靜咁走返去舖頭，好多時會變成爭取公平換貨嘅第一步。", "accept": [ "exchanges", "exchanged", "exchanging" ] },
+        { "id": "receipt", "word": "receipt", "ipa": "/rɪˈsiːt/", "pos": "名詞", "zh": "收據；收條", "example": "Last month I did not bring the receipt on my first trip to the shop.", "example_zh": "上個月，我第一次去舖頭嗰陣冇帶張收據。", "accept": [ "receipts" ] },
+        { "id": "shop-assistant", "word": "shop assistant", "ipa": "/ˌʃɒp əˈsɪstənt/", "pos": "名詞片語", "zh": "店員；店務員", "example": "A shopper does not need to shout before they speak to a shop assistant.", "example_zh": "顧客唔需要先嗌大聲，先至同店員講嘢。", "say": "shop assistant", "accept": [ "shop assistants", "shop-assistant" ] },
+        { "id": "frontline-staff", "word": "frontline staff", "ipa": "/ˌfrʌntlaɪn ˈstɑːf/", "pos": "名詞片語", "zh": "前線員工；前線職員", "example": "A clear receipt lets frontline staff help you faster, making the visit shorter.", "example_zh": "一張清晰嘅收據讓前線員工更快幫到你，令呢次到訪更短。", "say": "frontline staff", "accept": [ "front-line staff", "front line staff" ] },
+        { "id": "calmly", "word": "calmly", "ipa": "/ˈkɑːmli/", "pos": "副詞", "zh": "平靜地；冷靜地", "example": "Many adults prefer asking for an exchange calmly, because they do not want to lose their temper.", "example_zh": "好多成年人都寧願平靜咁要求換貨，因為佢哋唔想發脾氣。" },
+        { "id": "counter", "word": "counter", "ipa": "/ˈkaʊntə/", "pos": "名詞", "zh": "櫃枱；櫃檯", "example": "What should a busy adult take to the counter when the product fails?", "example_zh": "當貨品失靈嘅時候，一個忙碌嘅成年人應該帶啲乜去櫃枱？", "accept": [ "counters" ] },
+        { "id": "demand", "word": "demand", "ipa": "/dɪˈmɑːnd/", "pos": "動詞", "zh": "強求；要求（較強硬）", "example": "They should keep speaking politely, and they should not demand an instant refund.", "example_zh": "佢哋應該繼續有禮貌咁講，而且唔應該強求即時退款。", "accept": [ "demands", "demanded", "demanding" ] },
+        { "id": "reasonable", "word": "reasonable", "ipa": "/ˈriːznəbl/", "pos": "形容詞", "zh": "合理嘅；公道嘅", "example": "Does a clear receipt still help with a reasonable request at the counter?", "example_zh": "一張清晰嘅收據，喺櫃枱提出合理要求嗰陣，係咪仍然有幫助？", "accept": [ "reasonably", "reasonableness" ] },
+        { "id": "warranty", "word": "warranty", "ipa": "/ˈwɒrənti/", "pos": "名詞", "zh": "保用期；保用證", "example": "The warranty, which has not expired after two months, made me request an exchange.", "example_zh": "個保用期過咗兩個月都仲未完，令我提出換貨要求。", "accept": [ "warranties" ] },
+        { "id": "exchange-policy", "word": "exchange policy", "ipa": "/ɪksˈtʃeɪndʒ ˈpɒləsi/", "pos": "名詞片語", "zh": "換貨政策", "example": "Adults can consider checking the exchange policy and avoid raising their voice.", "example_zh": "成年人可以考慮先睇換貨政策，並且避免提高嗓門。", "say": "exchange policy", "accept": [ "exchange policies", "policy" ] },
+        { "id": "lose-your-temper", "word": "lose your temper", "ipa": "/luːz jɔː ˈtempə/", "pos": "動詞片語", "zh": "發脾氣；動怒", "example": "Many adults prefer asking for an exchange calmly, because they do not want to lose their temper.", "example_zh": "好多成年人都寧願平靜咁要求換貨，因為佢哋唔想發脾氣。", "say": "lose your temper", "accept": [ "lose their temper", "lose his temper", "lose her temper", "lose my temper", "lost your temper", "losing your temper" ] }
+      ]
     }
   ]
 }
