@@ -895,6 +895,24 @@
         { "id": "exchange-policy", "word": "exchange policy", "ipa": "/ɪksˈtʃeɪndʒ ˈpɒləsi/", "pos": "名詞片語", "zh": "換貨政策", "example": "Adults can consider checking the exchange policy and avoid raising their voice.", "example_zh": "成年人可以考慮先睇換貨政策，並且避免提高嗓門。", "say": "exchange policy", "accept": [ "exchange policies", "policy" ] },
         { "id": "lose-your-temper", "word": "lose your temper", "ipa": "/luːz jɔː ˈtempə/", "pos": "動詞片語", "zh": "發脾氣；動怒", "example": "Many adults prefer asking for an exchange calmly, because they do not want to lose their temper.", "example_zh": "好多成年人都寧願平靜咁要求換貨，因為佢哋唔想發脾氣。", "say": "lose your temper", "accept": [ "lose their temper", "lose his temper", "lose her temper", "lose my temper", "lost your temper", "losing your temper" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-03 · Finish On Time",
+      "added": "2026-12-03",
+      "words": [
+        { "id": "work-from-home", "word": "work-from-home", "ipa": "/ˌwɜːk frəm ˈhəʊm/", "pos": "形容詞", "zh": "在家工作嘅；在家辦公嘅", "example": "Many working adults in Hong Kong feel tired when a work-from-home day never ends.", "example_zh": "香港好多在職人士，當在家工作嗰日永遠收唔到工嘅時候，會覺得攰。", "say": "work from home", "accept": [ "work from home", "working from home", "work-from-home day" ] },
+        { "id": "arrangement", "word": "arrangement", "ipa": "/əˈreɪndʒmənt/", "pos": "名詞", "zh": "安排；佈置", "example": "Even though this arrangement feels convenient at first, a clear end time still matters.", "example_zh": "即使呢個安排一開始感覺方便，一個清晰嘅收工時間仍然好重要。", "accept": [ "arrangements", "arrange", "arranged" ] },
+        { "id": "laptop", "word": "laptop", "ipa": "/ˈlæptɒp/", "pos": "名詞", "zh": "手提電腦；筆記本電腦", "example": "Many adults prefer closing the laptop on time, because they do not want to work until midnight.", "example_zh": "好多成年人都寧願準時合上手提電腦，因為佢哋唔想做到半夜。", "accept": [ "laptops" ] },
+        { "id": "finishing-time", "word": "finishing time", "ipa": "/ˈfɪnɪʃɪŋ taɪm/", "pos": "名詞片語", "zh": "收工時間；結束時間", "example": "Last month I did not set a finishing time on my first work-from-home day.", "example_zh": "上個月，我第一次在家工作嗰日冇定一個收工時間。", "say": "finishing time", "accept": [ "finishing times", "end time", "finish time" ] },
+        { "id": "exhausted", "word": "exhausted", "ipa": "/ɪɡˈzɔːstɪd/", "pos": "形容詞", "zh": "筋疲力盡嘅；非常疲倦嘅", "example": "How long did that endless evening take before I felt truly exhausted?", "example_zh": "喺我真正覺得筋疲力盡之前，嗰個冇完冇了嘅夜晚用咗幾耐？", "accept": [ "exhaust", "exhausting", "exhaustion" ] },
+        { "id": "living-room", "word": "living room", "ipa": "/ˈlɪvɪŋ ruːm/", "pos": "名詞片語", "zh": "大廳；客廳", "example": "The living room, which has not stayed tidy during busy weeks, made me lose focus.", "example_zh": "大廳喺繁忙嘅幾個星期都未保持整齊，令我失去專注。", "say": "living room", "accept": [ "living rooms", "living-room" ] },
+        { "id": "informal", "word": "informal", "ipa": "/ɪnˈfɔːml/", "pos": "形容詞", "zh": "唔正式嘅；非正式嘅", "example": "Although a home office may feel informal, being disciplined is not difficult.", "example_zh": "雖然一個家庭辦公室可能感覺唔正式，保持自律並唔係好難。", "accept": [ "informally", "informality" ] },
+        { "id": "disciplined", "word": "disciplined", "ipa": "/ˈdɪsəplɪnd/", "pos": "形容詞", "zh": "自律嘅；有紀律嘅", "example": "Although a home office may feel informal, being disciplined is not difficult.", "example_zh": "雖然一個家庭辦公室可能感覺唔正式，保持自律並唔係好難。", "accept": [ "discipline", "self-disciplined" ] },
+        { "id": "alarm", "word": "alarm", "ipa": "/əˈlɑːm/", "pos": "名詞", "zh": "鬧鐘；警報", "example": "A simple alarm lets tired workers stop on time, making the evening calmer.", "example_zh": "一個簡單嘅鬧鐘讓疲倦嘅上班族準時停低，令夜晚更平靜。", "accept": [ "alarms", "alarm clock" ] },
+        { "id": "quiet-corner", "word": "quiet corner", "ipa": "/ˌkwaɪət ˈkɔːnə/", "pos": "名詞片語", "zh": "安靜嘅角落；寧靜一角", "example": "Family members can let you keep a quiet corner during work hours.", "example_zh": "家人可以讓你喺工作時間保留一個安靜嘅角落。", "say": "quiet corner", "accept": [ "quiet corners", "a quiet corner" ] },
+        { "id": "home-office", "word": "home office", "ipa": "/ˌhəʊm ˈɒfɪs/", "pos": "名詞片語", "zh": "家庭辦公室；在家辦公嘅位置", "example": "Although a home office may feel informal, being disciplined is not difficult.", "example_zh": "雖然一個家庭辦公室可能感覺唔正式，保持自律並唔係好難。", "say": "home office", "accept": [ "home offices", "home-office" ] },
+        { "id": "peaceful", "word": "peaceful", "ipa": "/ˈpiːsfl/", "pos": "形容詞", "zh": "平靜嘅；安寧嘅", "example": "Since that day I have not answered late messages at the table, allowing dinner to stay peaceful.", "example_zh": "自從嗰日之後，我再冇喺飯桌回覆遲來嘅訊息，令晚餐保持平靜。", "accept": [ "peacefully", "peace" ] }
+      ]
     }
   ]
 }
