@@ -913,6 +913,24 @@
         { "id": "home-office", "word": "home office", "ipa": "/ˌhəʊm ˈɒfɪs/", "pos": "名詞片語", "zh": "家庭辦公室；在家辦公嘅位置", "example": "Although a home office may feel informal, being disciplined is not difficult.", "example_zh": "雖然一個家庭辦公室可能感覺唔正式，保持自律並唔係好難。", "say": "home office", "accept": [ "home offices", "home-office" ] },
         { "id": "peaceful", "word": "peaceful", "ipa": "/ˈpiːsfl/", "pos": "形容詞", "zh": "平靜嘅；安寧嘅", "example": "Since that day I have not answered late messages at the table, allowing dinner to stay peaceful.", "example_zh": "自從嗰日之後，我再冇喺飯桌回覆遲來嘅訊息，令晚餐保持平靜。", "accept": [ "peacefully", "peace" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-04 · Shenzhen Weekend",
+      "added": "2026-12-04",
+      "words": [
+        { "id": "weekend-trip", "word": "weekend trip", "ipa": "/ˌwiːkend ˈtrɪp/", "pos": "名詞片語", "zh": "週末短遊；週末旅行", "example": "Many working adults in Hong Kong enjoy a short weekend trip to Shenzhen.", "example_zh": "香港好多在職人士都鍾意去深圳度過一個短暫嘅週末。", "say": "weekend trip", "accept": [ "weekend trips", "weekend-trip" ] },
+        { "id": "travel-plan", "word": "travel plan", "ipa": "/ˈtrævl plæn/", "pos": "名詞片語", "zh": "行程計劃；旅遊計劃", "example": "Even though the city feels close, a clear travel plan still matters.", "example_zh": "即使呢個城市感覺好近，一個清晰嘅行程計劃仍然好重要。", "say": "travel plan", "accept": [ "travel plans", "travel-plan" ] },
+        { "id": "traveller", "word": "traveller", "ipa": "/ˈtrævələ/", "pos": "名詞", "zh": "旅客；旅行者（英式拼法）", "example": "A traveller does not need to carry a heavy suitcase for one night.", "example_zh": "一個旅客唔需要為咗住一晚而帶一個沉重嘅行李箱。", "accept": [ "travellers", "traveler", "travelers" ] },
+        { "id": "suitcase", "word": "suitcase", "ipa": "/ˈsuːtkeɪs/", "pos": "名詞", "zh": "行李箱；手提箱", "example": "A traveller does not need to carry a heavy suitcase for one night.", "example_zh": "一個旅客唔需要為咗住一晚而帶一個沉重嘅行李箱。", "accept": [ "suitcases" ] },
+        { "id": "packing-list", "word": "packing list", "ipa": "/ˈpækɪŋ lɪst/", "pos": "名詞片語", "zh": "行李清單；打包清單", "example": "Does a simple packing list still help you stay calm at the gate?", "example_zh": "一份簡單嘅行李清單，係咪仍然幫你喺閘口保持冷靜？", "say": "packing list", "accept": [ "packing lists" ] },
+        { "id": "return-time", "word": "return time", "ipa": "/rɪˈtɜːn taɪm/", "pos": "名詞片語", "zh": "回程時間；回程班次時間", "example": "Last month I did not check the return time on my first Shenzhen trip.", "example_zh": "上個月，我第一次去深圳嗰次冇查返程時間。", "say": "return time", "accept": [ "return times", "return-time" ] },
+        { "id": "border-hall", "word": "border hall", "ipa": "/ˈbɔːdə hɔːl/", "pos": "名詞片語", "zh": "過關大堂；過境大廳", "example": "The border hall, which has not stayed empty during weekends, made me feel impatient.", "example_zh": "過關大堂喺週末都未保持空曠，令我覺得不耐煩。", "say": "border hall", "accept": [ "border halls", "border-hall" ] },
+        { "id": "impatient", "word": "impatient", "ipa": "/ɪmˈpeɪʃnt/", "pos": "形容詞", "zh": "不耐煩嘅；沒有耐性嘅", "example": "The border hall, which has not stayed empty during weekends, made me feel impatient.", "example_zh": "過關大堂喺週末都未保持空曠，令我覺得不耐煩。", "accept": [ "impatiently", "impatience" ] },
+        { "id": "daily-budget", "word": "daily budget", "ipa": "/ˌdeɪli ˈbʌdʒɪt/", "pos": "名詞片語", "zh": "每日預算；一天可用嘅開支額", "example": "Adults can consider setting a daily budget and avoid spending too much on meals.", "example_zh": "成年人可以考慮定一個每日預算，並且避免喺食嘢上面花太多錢。", "say": "daily budget", "accept": [ "daily budgets" ] },
+        { "id": "relaxed", "word": "relaxed", "ipa": "/rɪˈlækst/", "pos": "形容詞", "zh": "輕鬆嘅；放鬆嘅", "example": "Since that day I have not left without a plan, allowing the trip to stay relaxed.", "example_zh": "自從嗰日之後，我再冇喺冇計劃之下出發，令行程保持輕鬆。", "accept": [ "relax", "relaxing", "relaxation" ] },
+        { "id": "travel-light", "word": "travel light", "ipa": "/ˌtrævl ˈlaɪt/", "pos": "動詞片語", "zh": "輕裝出行；少帶行李去旅行", "example": "A simple packing list lets tired workers travel light, making the day smoother.", "example_zh": "一份簡單嘅行李清單讓疲倦嘅上班族輕裝出行，令嗰日更順暢。", "say": "travel light", "accept": [ "travels light", "travelling light", "traveling light" ] },
+        { "id": "quiet-hotel", "word": "quiet hotel", "ipa": "/ˌkwaɪət həʊˈtel/", "pos": "名詞片語", "zh": "安靜嘅酒店；寧靜旅館", "example": "Family members can help you choose a quiet hotel near the station.", "example_zh": "家人可以幫助你揀一間靠近車站嘅安靜酒店。", "say": "quiet hotel", "accept": [ "quiet hotels", "quiet-hotel" ] }
+      ]
     }
   ]
 }
