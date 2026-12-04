@@ -931,6 +931,24 @@
         { "id": "travel-light", "word": "travel light", "ipa": "/ˌtrævl ˈlaɪt/", "pos": "動詞片語", "zh": "輕裝出行；少帶行李去旅行", "example": "A simple packing list lets tired workers travel light, making the day smoother.", "example_zh": "一份簡單嘅行李清單讓疲倦嘅上班族輕裝出行，令嗰日更順暢。", "say": "travel light", "accept": [ "travels light", "travelling light", "traveling light" ] },
         { "id": "quiet-hotel", "word": "quiet hotel", "ipa": "/ˌkwaɪət həʊˈtel/", "pos": "名詞片語", "zh": "安靜嘅酒店；寧靜旅館", "example": "Family members can help you choose a quiet hotel near the station.", "example_zh": "家人可以幫助你揀一間靠近車站嘅安靜酒店。", "say": "quiet hotel", "accept": [ "quiet hotels", "quiet-hotel" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-05 · Cook Not Order",
+      "added": "2026-12-05",
+      "words": [
+        { "id": "delivery-app", "word": "delivery app", "ipa": "/dɪˈlɪvəri æp/", "pos": "名詞片語", "zh": "外賣應用程式；外賣 App", "example": "Many working adults in Hong Kong order dinner through a delivery app after a long day.", "example_zh": "香港好多在職人士放工之後都會透過外賣 App 叫晚餐。", "say": "delivery app", "accept": [ "delivery apps", "food delivery app" ] },
+        { "id": "home-cooking", "word": "home cooking", "ipa": "/həʊm ˈkʊkɪŋ/", "pos": "名詞片語", "zh": "自己煮；家常煮食", "example": "Even though home cooking feels tiring, a simple meal still becomes a healthier choice.", "example_zh": "即使自己煮感覺好攰，一餐簡單嘅飯仍然會變成更健康嘅選擇。", "say": "home cooking", "accept": [ "home-cooking" ] },
+        { "id": "delivery-fee", "word": "delivery fee", "ipa": "/dɪˈlɪvəri fiː/", "pos": "名詞片語", "zh": "運費；送餐費", "example": "What should a tired adult do when delivery fees keep rising?", "example_zh": "當外賣運費不斷上升，一個疲倦嘅成年人應該做啲乜？", "say": "delivery fee", "accept": [ "delivery fees", "delivery charge" ] },
+        { "id": "shopping-list", "word": "shopping list", "ipa": "/ˈʃɒpɪŋ lɪst/", "pos": "名詞片語", "zh": "購物清單", "example": "Does a short shopping list still help you cook without stress?", "example_zh": "一份簡短嘅購物清單，係咪仍然幫你喺冇壓力之下煮餸？", "say": "shopping list", "accept": [ "shopping lists" ] },
+        { "id": "preparing", "word": "preparing", "ipa": "/prɪˈpeərɪŋ/", "pos": "動詞（-ing）", "zh": "準備；預備", "example": "Many adults prefer preparing rice early, because they do not want another late delivery.", "example_zh": "好多成年人都寧願早啲煲飯，因為佢哋唔想再等一次深夜外賣。", "say": "preparing", "accept": [ "prepare", "prepared" ] },
+        { "id": "expensive", "word": "expensive", "ipa": "/ɪkˈspensɪv/", "pos": "形容詞", "zh": "昂貴嘅；貴嘅", "example": "How long did that expensive meal take before I felt full?", "example_zh": "喺我覺得飽之前，嗰餐昂貴嘅外賣用咗幾耐？", "say": "expensive" },
+        { "id": "plastic-bags", "word": "plastic bags", "ipa": "/ˈplæstɪk bæɡz/", "pos": "名詞片語", "zh": "膠袋；塑膠袋", "example": "The plastic bags, which have not become lighter over time, made me feel guilty.", "example_zh": "啲膠袋隨住時間過去都未變得更輕，令我覺得內疚。", "say": "plastic bags", "accept": [ "plastic bag" ] },
+        { "id": "guilty", "word": "guilty", "ipa": "/ˈɡɪlti/", "pos": "形容詞", "zh": "內疚嘅；有罪疚感嘅", "example": "The plastic bags, which have not become lighter over time, made me feel guilty.", "example_zh": "啲膠袋隨住時間過去都未變得更輕，令我覺得內疚。", "say": "guilty" },
+        { "id": "kitchen-timer", "word": "kitchen timer", "ipa": "/ˈkɪtʃɪn ˈtaɪmə/", "pos": "名詞片語", "zh": "廚房計時器", "example": "A kitchen timer can let you keep cooking under control.", "example_zh": "一個廚房計時器可以讓你將煮食保持喺可控範圍。", "say": "kitchen timer", "accept": [ "kitchen timers", "timer" ] },
+        { "id": "chopping", "word": "chopping", "ipa": "/ˈtʃɒpɪŋ/", "pos": "動詞（-ing）", "zh": "切（菜）；剁", "example": "Adults can consider chopping vegetables on Sunday and avoid ordering during the week.", "example_zh": "成年人可以考慮喺星期日切好蔬菜，並且避免喺平日叫外賣。", "say": "chopping", "accept": [ "chop", "chopped" ] },
+        { "id": "plain", "word": "plain", "ipa": "/pleɪn/", "pos": "形容詞", "zh": "平淡嘅；簡單清淡嘅", "example": "Although a home meal may feel plain, being patient is not difficult.", "example_zh": "雖然一餐自家煮可能感覺平淡，保持耐心並唔係好難。", "say": "plain" },
+        { "id": "recipes", "word": "recipes", "ipa": "/ˈresɪpiz/", "pos": "名詞（複數）", "zh": "食譜；烹飪方法", "example": "They should keep trying simple recipes, and they should not open the app at once.", "example_zh": "佢哋應該繼續試簡單食譜，而且唔應該即刻打開個 App。", "say": "recipes", "accept": [ "recipe" ] }
+      ]
     }
   ]
 }
