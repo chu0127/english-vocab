@@ -949,6 +949,24 @@
         { "id": "plain", "word": "plain", "ipa": "/pleɪn/", "pos": "形容詞", "zh": "平淡嘅；簡單清淡嘅", "example": "Although a home meal may feel plain, being patient is not difficult.", "example_zh": "雖然一餐自家煮可能感覺平淡，保持耐心並唔係好難。", "say": "plain" },
         { "id": "recipes", "word": "recipes", "ipa": "/ˈresɪpiz/", "pos": "名詞（複數）", "zh": "食譜；烹飪方法", "example": "They should keep trying simple recipes, and they should not open the app at once.", "example_zh": "佢哋應該繼續試簡單食譜，而且唔應該即刻打開個 App。", "say": "recipes", "accept": [ "recipe" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-06 · Less Comparison",
+      "added": "2026-12-06",
+      "words": [
+        { "id": "news-feed", "word": "news feed", "ipa": "/njuːz fiːd/", "pos": "名詞片語", "zh": "動態消息；社交媒體資訊流", "example": "Holiday photos and new flats fill the news feed within a few minutes.", "example_zh": "只需幾分鐘，假期相片同新單位就會填滿動態消息。", "say": "news feed", "accept": [ "newsfeed", "feed", "news feeds" ] },
+        { "id": "highlights", "word": "highlights", "ipa": "/ˈhaɪlaɪts/", "pos": "名詞（複數）", "zh": "精華；亮點；精華片段", "example": "Other people's highlights often appear perfect, so tired viewers feel smaller than before.", "example_zh": "人哋嘅精華片段好多時睇落好完美，所以疲倦嘅觀眾會覺得自己比以前更渺小。", "say": "highlights", "accept": [ "highlight" ] },
+        { "id": "appear", "word": "appear", "ipa": "/əˈpɪə/", "pos": "動詞", "zh": "顯得；睇落；看起來", "example": "Other people's highlights often appear perfect, so tired viewers feel smaller than before.", "example_zh": "人哋嘅精華片段好多時睇落好完美，所以疲倦嘅觀眾會覺得自己比以前更渺小。", "say": "appear", "accept": [ "appears", "appeared", "appearing" ] },
+        { "id": "comparison", "word": "comparison", "ipa": "/kəmˈpærɪsən/", "pos": "名詞", "zh": "比較", "example": "Even though a short look feels harmless, unfair comparison soon becomes a nightly habit.", "example_zh": "即使睇一陣感覺無害，唔公平嘅比較好快就會變成每晚嘅習慣。", "say": "comparison", "accept": [ "comparisons" ] },
+        { "id": "selected", "word": "selected", "ipa": "/sɪˈlektɪd/", "pos": "形容詞", "zh": "精選嘅；揀過嘅", "example": "You do not need to measure your quiet flat against a selected photo.", "example_zh": "你唔需要用自己清靜嘅單位，去同另一張精選相片比較。", "say": "selected", "accept": [ "select", "selecting" ] },
+        { "id": "snapshot", "word": "snapshot", "ipa": "/ˈsnæpʃɒt/", "pos": "名詞", "zh": "快拍；生活快照", "example": "Does a smiling snapshot still show the tiring week behind that trip?", "example_zh": "一張微笑嘅快拍，係咪仍然顯示到嗰次旅行背後嘅辛苦一星期？", "say": "snapshot", "accept": [ "snapshots" ] },
+        { "id": "envious", "word": "envious", "ipa": "/ˈenviəs/", "pos": "形容詞", "zh": "羨慕嘅；妒忌嘅", "example": "Most adults prefer checking messages only, because they do not want an envious night.", "example_zh": "大多數成年人都寧願淨係查訊息，因為佢哋唔想再捱一個充滿羨慕嘅夜晚。", "say": "envious", "accept": [ "envy" ] },
+        { "id": "filters", "word": "filters", "ipa": "/ˈfɪltəz/", "pos": "名詞（複數）", "zh": "濾鏡；（照片）濾鏡", "example": "The bright filters, which have not become more honest over time, made me doubt my self-worth.", "example_zh": "啲鮮豔濾鏡隨住時間過去都未變得更誠實，令我懷疑自己嘅自我價值。", "say": "filters", "accept": [ "filter" ] },
+        { "id": "self-worth", "word": "self-worth", "ipa": "/ˌselfˈwɜːθ/", "pos": "名詞", "zh": "自我價值", "example": "The bright filters, which have not become more honest over time, made me doubt my self-worth.", "example_zh": "啲鮮豔濾鏡隨住時間過去都未變得更誠實，令我懷疑自己嘅自我價值。", "say": "self-worth", "accept": [ "self worth", "selfworth" ] },
+        { "id": "unfollowing", "word": "unfollowing", "ipa": "/ʌnˈfɒləʊɪŋ/", "pos": "動詞（-ing）", "zh": "取消追蹤", "example": "Adults can consider unfollowing accounts that upset them and avoid reading highlights at midnight.", "example_zh": "成年人可以考慮取消追蹤令佢哋唔舒服嘅帳戶，並且避免喺午夜睇精華。", "say": "unfollowing", "accept": [ "unfollow", "unfollowed" ] },
+        { "id": "content", "word": "content", "ipa": "/kənˈtent/", "pos": "形容詞", "zh": "滿足嘅；知足嘅", "example": "Although another person's life may look perfect, being content is not foolish.", "example_zh": "雖然另一個人嘅生活可能睇落好完美，感到滿足並唔係愚蠢。", "say": "content", "accept": [ "contented" ] },
+        { "id": "imperfect", "word": "imperfect", "ipa": "/ɪmˈpɜːfɪkt/", "pos": "形容詞", "zh": "唔完美嘅；有缺點嘅", "example": "They should keep enjoying imperfect days, and they should not judge a whole month by one post.", "example_zh": "佢哋應該繼續享受唔完美嘅日子，而且唔應該用單一則帖文去判斷成個月。", "say": "imperfect" }
+      ]
     }
   ]
 }
