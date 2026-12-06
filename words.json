@@ -967,6 +967,24 @@
         { "id": "content", "word": "content", "ipa": "/kənˈtent/", "pos": "形容詞", "zh": "滿足嘅；知足嘅", "example": "Although another person's life may look perfect, being content is not foolish.", "example_zh": "雖然另一個人嘅生活可能睇落好完美，感到滿足並唔係愚蠢。", "say": "content", "accept": [ "contented" ] },
         { "id": "imperfect", "word": "imperfect", "ipa": "/ɪmˈpɜːfɪkt/", "pos": "形容詞", "zh": "唔完美嘅；有缺點嘅", "example": "They should keep enjoying imperfect days, and they should not judge a whole month by one post.", "example_zh": "佢哋應該繼續享受唔完美嘅日子，而且唔應該用單一則帖文去判斷成個月。", "say": "imperfect" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-07 · Fake Emergency",
+      "added": "2026-12-07",
+      "words": [
+        { "id": "emergency", "word": "emergency", "ipa": "/ɪˈmɜːdʒənsi/", "pos": "名詞", "zh": "緊急事故；緊急情況", "example": "The text often claims there is an emergency and asks for a quick transfer.", "example_zh": "段字好多時聲稱有緊急事故，並要求你即刻轉帳。", "say": "emergency", "accept": [ "emergencies" ] },
+        { "id": "claim", "word": "claim", "ipa": "/kleɪm/", "pos": "動詞", "zh": "聲稱；宣稱", "example": "The text often claims there is an emergency and asks for a quick transfer.", "example_zh": "段字好多時聲稱有緊急事故，並要求你即刻轉帳。", "say": "claim", "accept": [ "claims", "claimed", "claiming" ] },
+        { "id": "pressured", "word": "pressured", "ipa": "/ˈpreʃəd/", "pos": "形容詞", "zh": "感到被逼嘅；有壓力嘅", "example": "Tired readers feel pressured, so a rushed payment soon becomes a costly habit.", "example_zh": "疲倦嘅讀者會感到被逼，所以倉促付款好快就會變成代價高昂嘅習慣。", "say": "pressured", "accept": [ "pressure", "pressures", "pressuring" ] },
+        { "id": "payment", "word": "payment", "ipa": "/ˈpeɪmənt/", "pos": "名詞", "zh": "付款；支付", "example": "Tired readers feel pressured, so a rushed payment soon becomes a costly habit.", "example_zh": "疲倦嘅讀者會感到被逼，所以倉促付款好快就會變成代價高昂嘅習慣。", "say": "payment", "accept": [ "payments" ] },
+        { "id": "costly", "word": "costly", "ipa": "/ˈkɒstli/", "pos": "形容詞", "zh": "代價高昂嘅；昂貴嘅", "example": "Tired readers feel pressured, so a rushed payment soon becomes a costly habit.", "example_zh": "疲倦嘅讀者會感到被逼，所以倉促付款好快就會變成代價高昂嘅習慣。", "say": "costly" },
+        { "id": "request", "word": "request", "ipa": "/rɪˈkwest/", "pos": "名詞", "zh": "請求；要求", "example": "Even though the request looks familiar, a real relative does not usually hide a simple name.", "example_zh": "即使個請求睇落好熟口熟面，真正嘅親人通常都唔會隱藏一個簡單嘅名。", "say": "request", "accept": [ "requests" ] },
+        { "id": "familiar", "word": "familiar", "ipa": "/fəˈmɪliə/", "pos": "形容詞", "zh": "熟悉嘅；熟口熟面嘅", "example": "Even though the request looks familiar, a real relative does not usually hide a simple name.", "example_zh": "即使個請求睇落好熟口熟面，真正嘅親人通常都唔會隱藏一個簡單嘅名。", "say": "familiar", "accept": [ "familiarity" ] },
+        { "id": "sudden", "word": "sudden", "ipa": "/ˈsʌdən/", "pos": "形容詞", "zh": "突然嘅；突如其來嘅", "example": "After work, many Hong Kong adults open WhatsApp and find a sudden family message.", "example_zh": "忙碌放工之後，好多香港成年人打開 WhatsApp，就會見到一則突然出現嘅家人訊息。", "say": "sudden", "accept": [ "suddenly" ] },
+        { "id": "scare", "word": "scare", "ipa": "/skeə/", "pos": "名詞", "zh": "驚嚇；恐慌", "example": "How long did that scare take to fade after I called him?", "example_zh": "我打俾佢之後，嗰陣驚嚇用咗幾耐先消退？", "say": "scare", "accept": [ "scares", "scared", "scaring" ] },
+        { "id": "confirm", "word": "confirm", "ipa": "/kənˈfɜːm/", "pos": "動詞", "zh": "確認；證實", "example": "A short voice call can let you confirm the story before you pay.", "example_zh": "一通簡短嘅語音電話可以讓你喺付款前先確認件事。", "say": "confirm", "accept": [ "confirms", "confirmed", "confirming", "confirmation" ] },
+        { "id": "unkind", "word": "unkind", "ipa": "/ˌʌnˈkaɪnd/", "pos": "形容詞", "zh": "唔近人情嘅；刻薄嘅", "example": "Although a fake emergency may look genuine, being careful is not unkind.", "example_zh": "雖然一場假嘅緊急事故可能睇落好真實，小心謹慎並唔係唔近人情。", "say": "unkind", "accept": [ "unkindly", "unkindness" ] },
+        { "id": "savings", "word": "savings", "ipa": "/ˈseɪvɪŋz/", "pos": "名詞（複數）", "zh": "積蓄；存款", "example": "In short, a sudden money request is not always a family emergency, so a calm call can protect your savings.", "example_zh": "簡單嚟講，突如其來嘅要錢請求唔一定係家人緊急事故，所以一通冷靜嘅電話可以保護你嘅積蓄。", "say": "savings", "accept": [ "saving" ] }
+      ]
     }
   ]
 }
