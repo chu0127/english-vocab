@@ -985,6 +985,24 @@
         { "id": "unkind", "word": "unkind", "ipa": "/ˌʌnˈkaɪnd/", "pos": "形容詞", "zh": "唔近人情嘅；刻薄嘅", "example": "Although a fake emergency may look genuine, being careful is not unkind.", "example_zh": "雖然一場假嘅緊急事故可能睇落好真實，小心謹慎並唔係唔近人情。", "say": "unkind", "accept": [ "unkindly", "unkindness" ] },
         { "id": "savings", "word": "savings", "ipa": "/ˈseɪvɪŋz/", "pos": "名詞（複數）", "zh": "積蓄；存款", "example": "In short, a sudden money request is not always a family emergency, so a calm call can protect your savings.", "example_zh": "簡單嚟講，突如其來嘅要錢請求唔一定係家人緊急事故，所以一通冷靜嘅電話可以保護你嘅積蓄。", "say": "savings", "accept": [ "saving" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-08 · Quiet Colleague",
+      "added": "2026-12-08",
+      "words": [
+        { "id": "greet", "word": "greet", "ipa": "/ɡriːt/", "pos": "動詞", "zh": "迎接；打招呼", "example": "Mrs Lau works at the front desk, and she greets every visitor with a warm smile.", "example_zh": "劉太喺前台工作，佢會用溫暖嘅笑容迎接每一位訪客。", "say": "greet", "accept": [ "greets", "greeted", "greeting" ] },
+        { "id": "visitor", "word": "visitor", "ipa": "/ˈvɪzɪtə/", "pos": "名詞", "zh": "訪客；探訪者", "example": "Mrs Lau works at the front desk, and she greets every visitor with a warm smile.", "example_zh": "劉太喺前台工作，佢會用溫暖嘅笑容迎接每一位訪客。", "say": "visitor", "accept": [ "visitors" ] },
+        { "id": "steady", "word": "steady", "ipa": "/ˈstedi/", "pos": "形容詞", "zh": "穩定嘅；沉穩嘅", "example": "Even though her job looks simple, her steady attitude makes our whole team calmer.", "example_zh": "即使佢嘅工作睇落簡單，佢穩定嘅態度令我哋成隊人都更加平靜。", "say": "steady", "accept": [ "steadily" ] },
+        { "id": "attitude", "word": "attitude", "ipa": "/ˈætɪtjuːd/", "pos": "名詞", "zh": "態度", "example": "Even though her job looks simple, her steady attitude makes our whole team calmer.", "example_zh": "即使佢嘅工作睇落簡單，佢穩定嘅態度令我哋成隊人都更加平靜。", "say": "attitude", "accept": [ "attitudes" ] },
+        { "id": "appointment", "word": "appointment", "ipa": "/əˈpɔɪntmənt/", "pos": "名詞", "zh": "預約；約會", "example": "Every morning Mrs Lau arrives early and checks the appointments carefully.", "example_zh": "每日朝早，劉太都會早到，並仔細核對預約。", "say": "appointment", "accept": [ "appointments" ] },
+        { "id": "temper", "word": "temper", "ipa": "/ˈtempə/", "pos": "名詞", "zh": "脾氣（lose one's temper 發脾氣）", "example": "When an impatient customer raises his voice, she does not lose her temper.", "example_zh": "當一個冇耐性嘅客人大聲講話，佢都唔會發脾氣。", "say": "temper", "accept": [ "tempers" ] },
+        { "id": "solution", "word": "solution", "ipa": "/səˈluːʃən/", "pos": "名詞", "zh": "解決方法；解決方案", "example": "Mrs Lau listens first and helps the customer find a solution.", "example_zh": "劉太會先聆聽，然後幫助個客人搵解決方法。", "say": "solution", "accept": [ "solutions" ] },
+        { "id": "master", "word": "master", "ipa": "/ˈmɑːstə/", "pos": "動詞", "zh": "掌握；精通", "example": "How long did she take to master the system?", "example_zh": "佢用咗幾耐先掌握到套系統？", "say": "master", "accept": [ "masters", "mastered", "mastering" ] },
+        { "id": "humble", "word": "humble", "ipa": "/ˈhʌmbl/", "pos": "形容詞", "zh": "謙虛嘅", "example": "I think so, because Mrs Lau possesses the character of being patient and humble.", "example_zh": "我諗係可以，因為劉太擁有有耐性同謙虛嘅品格。", "say": "humble", "accept": [ "humbly" ] },
+        { "id": "ashamed", "word": "ashamed", "ipa": "/əˈʃeɪmd/", "pos": "形容詞", "zh": "慚愧嘅；難為情嘅", "example": "She stayed late to practise, causing some of us to feel ashamed.", "example_zh": "佢留低加班練習，令我哋有啲人覺得慚愧。", "say": "ashamed" },
+        { "id": "persistence", "word": "persistence", "ipa": "/pəˈsɪstəns/", "pos": "名詞", "zh": "堅持；毅力", "example": "In short, Mrs Lau is a testament to quiet persistence, so I want to be like her.", "example_zh": "簡單嚟講，劉太係默默堅持嘅明證，所以我想成為好似佢咁嘅人。", "say": "persistence", "accept": [ "persistent" ] },
+        { "id": "weakness", "word": "weakness", "ipa": "/ˈwiːknəs/", "pos": "名詞", "zh": "軟弱；弱點", "example": "Being kind to everyone is not weakness, and it can inspire the people around us.", "example_zh": "對每個人都親切並唔係軟弱，而且可以啟發我哋身邊嘅人。", "say": "weakness", "accept": [ "weaknesses", "weak" ] }
+      ]
     }
   ]
 }
