@@ -1003,6 +1003,24 @@
         { "id": "persistence", "word": "persistence", "ipa": "/pəˈsɪstəns/", "pos": "名詞", "zh": "堅持；毅力", "example": "In short, Mrs Lau is a testament to quiet persistence, so I want to be like her.", "example_zh": "簡單嚟講，劉太係默默堅持嘅明證，所以我想成為好似佢咁嘅人。", "say": "persistence", "accept": [ "persistent" ] },
         { "id": "weakness", "word": "weakness", "ipa": "/ˈwiːknəs/", "pos": "名詞", "zh": "軟弱；弱點", "example": "Being kind to everyone is not weakness, and it can inspire the people around us.", "example_zh": "對每個人都親切並唔係軟弱，而且可以啟發我哋身邊嘅人。", "say": "weakness", "accept": [ "weaknesses", "weak" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-09 · Same Wake-Up Time",
+      "added": "2026-12-09",
+      "words": [
+        { "id": "lie-in", "word": "lie-in", "ipa": "/ˌlaɪ ˈɪn/", "pos": "名詞", "zh": "賴床；瞓到好晏（英式用法）", "example": "Many Hong Kong adults sleep late on Friday and enjoy a long lie-in on Saturday.", "example_zh": "好多香港打工仔星期五夜晚瞓得遲，星期六就享受賴床。", "say": "lie-in", "accept": [ "lie in" ] },
+        { "id": "groggy", "word": "groggy", "ipa": "/ˈɡrɒɡi/", "pos": "形容詞", "zh": "昏昏沉沉嘅；未瞓醒嘅", "example": "By Monday morning, however, they feel groggy and sluggish at work.", "example_zh": "不過到咗星期一朝早，佢哋喺返工時就覺得昏昏沉沉、冇精神。", "say": "groggy" },
+        { "id": "sluggish", "word": "sluggish", "ipa": "/ˈslʌɡɪʃ/", "pos": "形容詞", "zh": "冇精神嘅；慢吞吞嘅", "example": "By Monday morning, however, they feel groggy and sluggish at work.", "example_zh": "不過到咗星期一朝早，佢哋喺返工時就覺得昏昏沉沉、冇精神。", "say": "sluggish" },
+        { "id": "body-clock", "word": "body clock", "ipa": "/ˌbɒdi ˈklɒk/", "pos": "名詞片語", "zh": "生理時鐘；身體時鐘", "example": "Even though a lie-in feels like a reward, it can disturb our body clock, which controls when we feel sleepy.", "example_zh": "即使賴床好似係一種獎勵，佢可以打亂我哋嘅生理時鐘，而生理時鐘就係控制我哋幾時覺得眼瞓。", "say": "body clock", "accept": [ "body clocks" ] },
+        { "id": "reward", "word": "reward", "ipa": "/rɪˈwɔːd/", "pos": "名詞", "zh": "獎勵；回報", "example": "Even though a lie-in feels like a reward, it can disturb our body clock, which controls when we feel sleepy.", "example_zh": "即使賴床好似係一種獎勵，佢可以打亂我哋嘅生理時鐘，而生理時鐘就係控制我哋幾時覺得眼瞓。", "say": "reward", "accept": [ "rewards" ] },
+        { "id": "noon", "word": "noon", "ipa": "/nuːn/", "pos": "名詞", "zh": "中午十二點", "example": "Last spring I slept until noon every Sunday after a tiring week.", "example_zh": "去年春天，我經過一個攰透嘅星期之後，每個星期日都瞓到中午。", "say": "noon" },
+        { "id": "curtain", "word": "curtain", "ipa": "/ˈkɜːtən/", "pos": "名詞", "zh": "窗簾", "example": "I opened the curtains and let the daylight help me wake up.", "example_zh": "我拉開窗簾，讓日光幫我醒神。", "say": "curtain", "accept": [ "curtains" ] },
+        { "id": "daylight", "word": "daylight", "ipa": "/ˈdeɪlaɪt/", "pos": "名詞", "zh": "日光；天然光", "example": "I opened the curtains and let the daylight help me wake up.", "example_zh": "我拉開窗簾，讓日光幫我醒神。", "say": "daylight" },
+        { "id": "adjust", "word": "adjust", "ipa": "/əˈdʒʌst/", "pos": "動詞", "zh": "適應；調整（adjust to 適應……）", "example": "How long did it take me to adjust to the new schedule?", "example_zh": "我用咗幾耐先適應到新時間表？", "say": "adjust", "accept": [ "adjusts", "adjusted", "adjusting" ] },
+        { "id": "schedule", "word": "schedule", "ipa": "/ˈʃedjuːl/", "pos": "名詞", "zh": "時間表；日程", "example": "How long did it take me to adjust to the new schedule?", "example_zh": "我用咗幾耐先適應到新時間表？", "say": "schedule", "accept": [ "schedules" ] },
+        { "id": "gradually", "word": "gradually", "ipa": "/ˈɡrædʒuəli/", "pos": "副詞", "zh": "漸漸地；逐步地", "example": "It took about three weeks, and mornings gradually became easier.", "example_zh": "用咗大約三個星期，而朝早漸漸變得容易啲。", "say": "gradually", "accept": [ "gradual" ] },
+        { "id": "fixed", "word": "fixed", "ipa": "/fɪkst/", "pos": "形容詞", "zh": "固定嘅", "example": "Does a fixed wake-up time really help adults sleep better at night?", "example_zh": "固定嘅起床時間真係幫到成年人夜晚瞓得好啲咩？", "say": "fixed" }
+      ]
     }
   ]
 }
