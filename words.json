@@ -1021,6 +1021,24 @@
         { "id": "gradually", "word": "gradually", "ipa": "/ˈɡrædʒuəli/", "pos": "副詞", "zh": "漸漸地；逐步地", "example": "It took about three weeks, and mornings gradually became easier.", "example_zh": "用咗大約三個星期，而朝早漸漸變得容易啲。", "say": "gradually", "accept": [ "gradual" ] },
         { "id": "fixed", "word": "fixed", "ipa": "/fɪkst/", "pos": "形容詞", "zh": "固定嘅", "example": "Does a fixed wake-up time really help adults sleep better at night?", "example_zh": "固定嘅起床時間真係幫到成年人夜晚瞓得好啲咩？", "say": "fixed" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-10 · Winter Morning Trail",
+      "added": "2026-12-10",
+      "words": [
+        { "id": "country-park", "word": "country park", "ipa": "/ˈkʌntri pɑːk/", "pos": "名詞片語", "zh": "郊野公園", "example": "Many busy adults enjoy a short, easy trail in a country park before lunch on Sunday.", "example_zh": "好多忙碌嘅成年人鍾意星期日午餐前，喺郊野公園行一條短而易行嘅山徑。", "say": "country park", "accept": [ "country parks" ] },
+        { "id": "cool", "word": "cool", "ipa": "/kuːl/", "pos": "形容詞", "zh": "清涼嘅；涼浸浸嘅", "example": "In December, Hong Kong mornings are cool and dry, so it is a lovely time to walk outdoors.", "example_zh": "十二月，香港嘅朝早涼爽又乾爽，所以係去戶外行吓嘅好時候。", "say": "cool", "accept": [ "cooler", "coolest" ] },
+        { "id": "stream", "word": "stream", "ipa": "/striːm/", "pos": "名詞", "zh": "溪流；小溪", "example": "It usually takes about two hours, including a short rest beside the stream.", "example_zh": "通常要大約兩個鐘，包括喺溪邊休息一陣。", "say": "stream", "accept": [ "streams" ] },
+        { "id": "pleasant", "word": "pleasant", "ipa": "/ˈpleznt/", "pos": "形容詞", "zh": "令人愉快嘅；舒服嘅", "example": "Even though the weather is cooler, the sun still shines, making a winter walk feel pleasant.", "example_zh": "即使天氣涼咗，太陽仍然照耀，令冬天行山感覺舒服。", "say": "pleasant", "accept": [ "pleasantly" ] },
+        { "id": "loop", "word": "loop", "ipa": "/luːp/", "pos": "名詞", "zh": "環迴路線；圈", "example": "My wife and I often take an easy loop in Tai Po Kau Nature Reserve on a winter morning.", "example_zh": "我同太太好多時會喺冬天朝早，去大埔滘自然護理區行一個易行嘅環迴路線。", "say": "loop", "accept": [ "loops" ] },
+        { "id": "equipment", "word": "equipment", "ipa": "/ɪˈkwɪpmənt/", "pos": "名詞（不可數）", "zh": "裝備；設備", "example": "We do not chase a high peak, and we do not need expensive equipment.", "example_zh": "我哋唔追高峰，亦唔需要昂貴嘅裝備。", "say": "equipment" },
+        { "id": "beginner", "word": "beginner", "ipa": "/bɪˈɡɪnə/", "pos": "名詞", "zh": "初學者；新手", "example": "What should a beginner bring on a short winter trail?", "example_zh": "初學者行一條短嘅冬天山徑，應該帶啲乜？", "say": "beginner", "accept": [ "beginners" ] },
+        { "id": "jacket", "word": "jacket", "ipa": "/ˈdʒækɪt/", "pos": "名詞", "zh": "外套；夾克", "example": "A bottle of water, a light jacket and shoes with a good grip are enough.", "example_zh": "一樽水、一件薄外套，同埋一對抓地力好嘅鞋就夠。", "say": "jacket", "accept": [ "jackets" ] },
+        { "id": "grip", "word": "grip", "ipa": "/ɡrɪp/", "pos": "名詞", "zh": "抓地力；握力", "example": "A bottle of water, a light jacket and shoes with a good grip are enough.", "example_zh": "一樽水、一件薄外套，同埋一對抓地力好嘅鞋就夠。", "say": "grip" },
+        { "id": "forecast", "word": "forecast", "ipa": "/ˈfɔːkɑːst/", "pos": "名詞", "zh": "預測（the weather forecast 天氣預報）", "example": "Last year, my wife did not check the forecast, and the sky suddenly turned grey.", "example_zh": "舊年，我太太冇睇天氣預報，天空突然變灰。", "say": "forecast", "accept": [ "forecasts", "weather forecast" ] },
+        { "id": "turn-back", "word": "turn back", "ipa": "/ˌtɜːn ˈbæk/", "pos": "動詞片語", "zh": "折返；回頭", "example": "Although we wanted to finish the loop, we turned back early, allowing us to reach the bus stop before the rain.", "example_zh": "雖然我哋想行完個環迴路線，我哋提早折返，令我哋喺落雨前去到巴士站。", "say": "turn back", "accept": [ "turns back", "turned back", "turning back" ] },
+        { "id": "birdsong", "word": "birdsong", "ipa": "/ˈbɜːdsɒŋ/", "pos": "名詞（不可數）", "zh": "雀鳥叫聲；鳥鳴", "example": "Although the walk was shorter than planned, we still enjoyed the fresh air and birdsong.", "example_zh": "雖然條路比計劃短，我哋仍然享受清新空氣同雀鳥叫聲。", "say": "birdsong", "accept": [ "bird song" ] }
+      ]
     }
   ]
 }
