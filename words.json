@@ -1039,6 +1039,24 @@
         { "id": "turn-back", "word": "turn back", "ipa": "/ˌtɜːn ˈbæk/", "pos": "動詞片語", "zh": "折返；回頭", "example": "Although we wanted to finish the loop, we turned back early, allowing us to reach the bus stop before the rain.", "example_zh": "雖然我哋想行完個環迴路線，我哋提早折返，令我哋喺落雨前去到巴士站。", "say": "turn back", "accept": [ "turns back", "turned back", "turning back" ] },
         { "id": "birdsong", "word": "birdsong", "ipa": "/ˈbɜːdsɒŋ/", "pos": "名詞（不可數）", "zh": "雀鳥叫聲；鳥鳴", "example": "Although the walk was shorter than planned, we still enjoyed the fresh air and birdsong.", "example_zh": "雖然條路比計劃短，我哋仍然享受清新空氣同雀鳥叫聲。", "say": "birdsong", "accept": [ "bird song" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-11 · Let Them Try First",
+      "added": "2026-12-11",
+      "words": [
+        { "id": "beside", "word": "beside", "ipa": "/bɪˈsaɪd/", "pos": "介詞", "zh": "喺……隔籬；喺……旁邊", "example": "At home, I sit beside my ten-year-old daughter while she does her Maths.", "example_zh": "喺屋企，囡囡做數學功課嗰陣，我會坐喺佢隔籬，佢今年十歲。", "say": "beside" },
+        { "id": "time-slot", "word": "time slot", "ipa": "/ˈtaɪm slɒt/", "pos": "名詞片語", "zh": "時段；時間段", "example": "We also have a fixed homework time slot from seven to eight o'clock, with a short break.", "example_zh": "我哋仲有一個固定嘅功課時段，由七點到八點，中間休息一陣。", "say": "time slot", "accept": [ "time slots" ] },
+        { "id": "break", "word": "break", "ipa": "/breɪk/", "pos": "名詞", "zh": "休息時間；小休", "example": "We also have a fixed homework time slot from seven to eight o'clock, with a short break.", "example_zh": "我哋仲有一個固定嘅功課時段，由七點到八點，中間休息一陣。", "say": "break", "accept": [ "breaks" ] },
+        { "id": "dislike", "word": "dislike", "ipa": "/dɪsˈlaɪk/", "pos": "動詞", "zh": "唔鍾意；厭惡", "example": "Although my daughter sometimes dislikes her break ending, she knows when the work will finish.", "example_zh": "雖然囡囡有時唔鍾意休息時間完咗，但佢知道啲功課幾時會做完。", "say": "dislike", "accept": [ "dislikes", "disliked", "disliking" ] },
+        { "id": "predictable", "word": "predictable", "ipa": "/prɪˈdɪktəbl/", "pos": "形容詞", "zh": "可以預計嘅；有規律可循嘅", "example": "A regular routine makes evening study feel predictable, allowing the whole family to relax afterwards.", "example_zh": "有規律嘅作息令夜晚溫書變得有預計，讓全家人之後都可以放鬆。", "say": "predictable" },
+        { "id": "passage", "word": "passage", "ipa": "/ˈpæsɪdʒ/", "pos": "名詞", "zh": "（文章嘅）一段；篇章", "example": "Last term, my daughter did not understand a reading passage, and I became impatient.", "example_zh": "上學期，囡囡唔明一篇閱讀文章，我就開始冇耐性。", "say": "passage", "accept": [ "passages" ] },
+        { "id": "shout", "word": "shout", "ipa": "/ʃaʊt/", "pos": "動詞", "zh": "大叫；鬧（shout at 向……喝罵）", "example": "I did not shout, but I read the whole passage to her, causing her to depend on me.", "example_zh": "我冇鬧佢，但我將成篇文章讀晒俾佢聽，令佢變得依賴我。", "say": "shout", "accept": [ "shouts", "shouted", "shouting" ] },
+        { "id": "depend-on", "word": "depend on", "ipa": "/dɪˈpend ɒn/", "pos": "動詞片語", "zh": "依賴；依靠", "example": "I did not shout, but I read the whole passage to her, causing her to depend on me.", "example_zh": "我冇鬧佢，但我將成篇文章讀晒俾佢聽，令佢變得依賴我。", "say": "depend on", "accept": [ "depends on", "depended on", "depending on" ] },
+        { "id": "praise", "word": "praise", "ipa": "/preɪz/", "pos": "動詞", "zh": "讚賞；稱讚", "example": "Later, her teacher suggested that we should praise effort instead of speed.", "example_zh": "之後，佢老師建議我哋應該讚佢嘅努力，而唔係讚佢做得快。", "say": "praise", "accept": [ "praises", "praised", "praising" ] },
+        { "id": "effort", "word": "effort", "ipa": "/ˈefət/", "pos": "名詞", "zh": "努力", "example": "Now I praise her effort, even when the answer is wrong.", "example_zh": "而家，就算佢答錯咗，我都會讚佢嘅努力。", "say": "effort", "accept": [ "efforts" ] },
+        { "id": "stuck", "word": "stuck", "ipa": "/stʌk/", "pos": "形容詞", "zh": "卡住咗嘅；困住嘅（be stuck）", "example": "When she is stuck, I ask what she has tried, which helps her explain her thinking.", "example_zh": "佢卡住咗嗰陣，我會問佢試過啲乜，呢個問題幫佢講出自己點樣諗。", "say": "stuck" },
+        { "id": "supportive", "word": "supportive", "ipa": "/səˈpɔːtɪv/", "pos": "形容詞", "zh": "支持嘅；給予支持嘅", "example": "In short, letting a child try first is a testament to patient, supportive parenting.", "example_zh": "簡單嚟講，讓小朋友自己先試，係有耐性、有支持嘅教養方式嘅明證。", "say": "supportive" }
+      ]
     }
   ]
 }
