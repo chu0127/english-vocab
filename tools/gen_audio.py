@@ -6,13 +6,20 @@ from common import ROOT, load_words, say_text
 VOICE, RATE = "en-GB-SoniaNeural", "-10%"
 force = set(sys.argv[2:]) if len(sys.argv) > 1 and sys.argv[1] == "--force" else set()
 
+TRIM_SILENCE = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
+                "areverse,"
+                "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,"
+                "areverse")
+
 def compress_mp3(path):
-    """Re-encode to 12 kbps mono to keep dist/index.html under ~8 MB (was 16 kbps)."""
+    """Re-encode to 8 kbps mono 24 kHz (lowest MP3 bitrate) and trim leading/trailing silence
+    to keep dist/index.html under ~8 MB. Since 2026-12-12 all clips are silence-trimmed."""
     import subprocess, tempfile
     tmp = path.with_suffix(".tmp.mp3")
     try:
         subprocess.run(
-            ["ffmpeg", "-y", "-i", str(path), "-codec:a", "libmp3lame", "-b:a", "12k", "-ac", "1", "-ar", "24000", str(tmp)],
+            ["ffmpeg", "-y", "-i", str(path), "-af", TRIM_SILENCE, "-map_metadata", "-1",
+             "-codec:a", "libmp3lame", "-b:a", "8k", "-ac", "1", "-ar", "24000", str(tmp)],
             check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
         if tmp.stat().st_size > 500:

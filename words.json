@@ -1057,6 +1057,23 @@
         { "id": "stuck", "word": "stuck", "ipa": "/stʌk/", "pos": "形容詞", "zh": "卡住咗嘅；困住嘅（be stuck）", "example": "When she is stuck, I ask what she has tried, which helps her explain her thinking.", "example_zh": "佢卡住咗嗰陣，我會問佢試過啲乜，呢個問題幫佢講出自己點樣諗。", "say": "stuck" },
         { "id": "supportive", "word": "supportive", "ipa": "/səˈpɔːtɪv/", "pos": "形容詞", "zh": "支持嘅；給予支持嘅", "example": "In short, letting a child try first is a testament to patient, supportive parenting.", "example_zh": "簡單嚟講，讓小朋友自己先試，係有耐性、有支持嘅教養方式嘅明證。", "say": "supportive" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-12 · Younger Colleague Teaches",
+      "added": "2026-12-12",
+      "words": [
+        { "id": "digital", "word": "digital", "ipa": "/ˈdɪdʒɪtl/", "pos": "形容詞", "zh": "數碼嘅；數位嘅", "example": "However, technology changes quickly, and adults often need new digital skills at work.", "example_zh": "不過，科技變得好快，大人喺工作上成日都要新嘅數碼技能。", "say": "digital" },
+        { "id": "younger", "word": "younger", "ipa": "/ˈjʌŋɡə/", "pos": "形容詞", "zh": "較年輕嘅；後生啲嘅", "example": "Sometimes the best teacher is a younger colleague who grew up with a smartphone.", "example_zh": "有時最好嘅老師，係一個用住智能手機大嘅年輕同事。", "say": "younger", "accept": [ "young" ] },
+        { "id": "smartphone", "word": "smartphone", "ipa": "/ˈsmɑːtfəʊn/", "pos": "名詞", "zh": "智能手機", "example": "Sometimes the best teacher is a younger colleague who grew up with a smartphone.", "example_zh": "有時最好嘅老師，係一個用住智能手機大嘅年輕同事。", "say": "smartphone", "accept": [ "smartphones" ] },
+        { "id": "edit", "word": "edit", "ipa": "/ˈedɪt/", "pos": "動詞", "zh": "剪接；編輯", "example": "I did not know how to edit videos on my phone, so I asked Mandy, a colleague in her twenties.", "example_zh": "我唔識用手機剪片，所以我問咗 Mandy，佢係一個廿幾歲嘅同事。", "say": "edit", "accept": [ "edits", "edited", "editing" ] },
+        { "id": "embarrassed", "word": "embarrassed", "ipa": "/ɪmˈbærəst/", "pos": "形容詞", "zh": "尷尬嘅；難為情嘅", "example": "At first, I felt embarrassed, because I kept pressing the wrong buttons.", "example_zh": "一開始我覺得尷尬，因為我不停撳錯掣。", "say": "embarrassed", "accept": [ "embarrassing", "embarrassment" ] },
+        { "id": "clip", "word": "clip", "ipa": "/klɪp/", "pos": "名詞", "zh": "（影片／錄音嘅）片段", "example": "She showed me how to cut a clip, add music and put subtitles on the screen.", "example_zh": "佢教我點樣剪一段片、加音樂，同埋喺畫面加上字幕。", "say": "clip", "accept": [ "clips" ] },
+        { "id": "subtitle", "word": "subtitle", "ipa": "/ˈsʌbˌtaɪtl/", "pos": "名詞", "zh": "字幕", "example": "She showed me how to cut a clip, add music and put subtitles on the screen.", "example_zh": "佢教我點樣剪一段片、加音樂，同埋喺畫面加上字幕。", "say": "subtitle", "accept": [ "subtitles" ] },
+        { "id": "mistake", "word": "mistake", "ipa": "/mɪˈsteɪk/", "pos": "名詞", "zh": "錯誤；錯處", "example": "When I made a mistake, she explained it patiently, which made me feel relaxed.", "example_zh": "我做錯咗嘅時候，佢好有耐性咁解釋，令我覺得放鬆。", "say": "mistake", "accept": [ "mistakes" ] },
+        { "id": "patiently", "word": "patiently", "ipa": "/ˈpeɪʃntli/", "pos": "副詞", "zh": "有耐性咁；耐心地", "example": "When I made a mistake, she explained it patiently, which made me feel relaxed.", "example_zh": "我做錯咗嘅時候，佢好有耐性咁解釋，令我覺得放鬆。", "say": "patiently" },
+        { "id": "proud", "word": "proud", "ipa": "/praʊd/", "pos": "形容詞", "zh": "自豪嘅；驕傲嘅（proud of 為……自豪）", "example": "It took about one hour, and I felt proud of the result.", "example_zh": "用咗大約一個鐘，而我對成果覺得好自豪。", "say": "proud" },
+        { "id": "step-by-step", "word": "step by step", "ipa": "/ˌstep baɪ ˈstep/", "pos": "副詞片語", "zh": "一步一步咁；逐步地", "example": "I do not fear new apps any more, because I know I can learn them step by step.", "example_zh": "我唔再驚新 App，因為我知道自己可以一步一步學識。", "say": "step by step" }
+      ]
     }
   ]
 }
