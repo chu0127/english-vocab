@@ -1074,6 +1074,19 @@
         { "id": "proud", "word": "proud", "ipa": "/praʊd/", "pos": "形容詞", "zh": "自豪嘅；驕傲嘅（proud of 為……自豪）", "example": "It took about one hour, and I felt proud of the result.", "example_zh": "用咗大約一個鐘，而我對成果覺得好自豪。", "say": "proud" },
         { "id": "step-by-step", "word": "step by step", "ipa": "/ˌstep baɪ ˈstep/", "pos": "副詞片語", "zh": "一步一步咁；逐步地", "example": "I do not fear new apps any more, because I know I can learn them step by step.", "example_zh": "我唔再驚新 App，因為我知道自己可以一步一步學識。", "say": "step by step" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-13 · Mum Learns Cashless Pay",
+      "added": "2026-12-13",
+      "words": [
+        { "id": "scan", "word": "scan", "ipa": "/skæn/", "pos": "動詞", "zh": "掃描", "example": "One Sunday, I took her to a café that asked customers to scan a QR code.", "example_zh": "有個星期日，我帶佢去一間要客人掃 QR code 嘅咖啡店。", "say": "scan", "accept": [ "scans", "scanned", "scanning" ] },
+        { "id": "qr-code", "word": "QR code", "ipa": "/ˌkjuː ˈɑː kəʊd/", "pos": "名詞", "zh": "二維碼；QR 碼", "example": "One Sunday, I took her to a café that asked customers to scan a QR code.", "example_zh": "有個星期日，我帶佢去一間要客人掃 QR code 嘅咖啡店。", "say": "Q R code", "accept": [ "QR codes" ] },
+        { "id": "at-her-own-speed", "word": "at her own speed", "ipa": "/ət hɜːr əʊn ˈspiːd/", "pos": "副詞片語", "zh": "按佢自己嘅速度", "example": "Instead, I sat beside her and let her follow each step at her own speed.", "example_zh": "反而，我坐喺佢隔籬，讓佢按自己嘅速度跟住做每一步。", "say": "at her own speed", "accept": [ "at your own speed", "at their own speed", "at his own speed" ] },
+        { "id": "point", "word": "point", "ipa": "/pɔɪnt/", "pos": "動詞", "zh": "指向；對準（point … at …）", "example": "First, she opened the app; then she found the scan button and pointed the camera at the code.", "example_zh": "首先，佢打開個 App；跟住搵到掃描掣，將鏡頭對準個碼。", "say": "point", "accept": [ "points", "pointed", "pointing" ] },
+        { "id": "go-through", "word": "go through", "ipa": "/ˌɡəʊ ˈθruː/", "pos": "動詞片語", "zh": "（付款、申請等）成功完成；通過", "example": "How did she feel when the payment went through? She laughed, because it was easier than she expected.", "example_zh": "付款成功嗰陣佢有咩感覺？佢笑咗，因為原來比佢預期容易。", "say": "go through", "accept": [ "went through", "goes through" ] },
+        { "id": "purse", "word": "purse", "ipa": "/pɜːs/", "pos": "名詞", "zh": "銀包；錢包", "example": "Although she can pay by phone, she still keeps some cash in her purse.", "example_zh": "雖然佢識用手機付款，但係佢個銀包仍然會擺啲現金。", "say": "purse", "accept": [ "purses" ] },
+        { "id": "backup", "word": "backup", "ipa": "/ˈbækʌp/", "pos": "名詞", "zh": "後備；備用方案", "example": "Sometimes an app freezes or the network fails, so cash is a useful backup.", "example_zh": "有時個 App 死機或者網絡斷線，所以現金係有用嘅後備。", "say": "backup", "accept": [ "back-up", "back up" ] }
+      ]
     }
   ]
 }
