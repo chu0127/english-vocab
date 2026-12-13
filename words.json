@@ -1087,6 +1087,24 @@
         { "id": "purse", "word": "purse", "ipa": "/pɜːs/", "pos": "名詞", "zh": "銀包；錢包", "example": "Although she can pay by phone, she still keeps some cash in her purse.", "example_zh": "雖然佢識用手機付款，但係佢個銀包仍然會擺啲現金。", "say": "purse", "accept": [ "purses" ] },
         { "id": "backup", "word": "backup", "ipa": "/ˈbækʌp/", "pos": "名詞", "zh": "後備；備用方案", "example": "Sometimes an app freezes or the network fails, so cash is a useful backup.", "example_zh": "有時個 App 死機或者網絡斷線，所以現金係有用嘅後備。", "say": "backup", "accept": [ "back-up", "back up" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-14 · Night-Before Prep",
+      "added": "2026-12-14",
+      "words": [
+        { "id": "in-a-rush", "word": "in a rush", "ipa": "/ɪn ə ˈrʌʃ/", "pos": "副詞片語", "zh": "急急腳；趕住", "example": "In Hong Kong, many working adults start the day in a rush. They look for keys, pack bags and forget important things.", "example_zh": "喺香港，好多在職成年人一開始嗰日就急急腳。佢哋周圍搵鎖匙、執袋，仲會唔記得重要嘢。", "say": "in a rush" },
+        { "id": "messy", "word": "messy", "ipa": "/ˈmesi/", "pos": "形容詞", "zh": "亂糟糟嘅；凌亂嘅", "example": "When the morning at home is messy and noisy, people often feel tired before they reach the office.", "example_zh": "如果朝早喺屋企亂糟糟又嘈吵，好多人未到寫字樓已經覺得攰。", "say": "messy" },
+        { "id": "the-night-before", "word": "the night before", "ipa": "/ðə ˌnaɪt bɪˈfɔː/", "pos": "副詞片語", "zh": "前一晚", "example": "What can a busy adult do to make the morning calmer? One simple answer is to prepare the night before.", "example_zh": "忙碌嘅成年人可以點樣令朝早從容啲？一個簡單答案就係前一晚預先準備。", "say": "the night before", "accept": [ "night before" ] },
+        { "id": "usual", "word": "usual", "ipa": "/ˈjuːʒuəl/", "pos": "形容詞", "zh": "平時嘅；慣常嘅", "example": "My usual evening routine is short, but it saves me a lot of time.", "example_zh": "我平時夜晚嘅慣例好短，但係幫我省返好多時間。", "say": "usual" },
+        { "id": "save-time", "word": "save time", "ipa": "/ˌseɪv ˈtaɪm/", "pos": "動詞片語", "zh": "節省時間", "example": "My usual evening routine is short, but it saves me a lot of time.", "example_zh": "我平時夜晚嘅慣例好短，但係幫我省返好多時間。", "say": "save time", "accept": [ "saves time", "saved time" ] },
+        { "id": "get-ready", "word": "get ready", "ipa": "/ˌɡet ˈredi/", "pos": "動詞片語", "zh": "準備好", "example": "After dinner, I spend about fifteen minutes getting ready for the next day.", "example_zh": "食完晚飯之後，我用大約十五分鐘準備第二日。", "say": "get ready", "accept": [ "getting ready", "got ready" ] },
+        { "id": "lay-out", "word": "lay out", "ipa": "/ˌleɪ ˈaʊt/", "pos": "動詞片語", "zh": "擺好；攤開準備好", "example": "I lay out my clothes, charge my phone and put my staff card beside the door.", "example_zh": "我會擺好第二日着嘅衫、幫手機叉電，同埋將員工證放喺門隔籬。", "say": "lay out", "accept": [ "laid out", "lays out" ] },
+        { "id": "staff-card", "word": "staff card", "ipa": "/ˈstɑːf kɑːd/", "pos": "名詞", "zh": "員工證", "example": "I lay out my clothes, charge my phone and put my staff card beside the door.", "example_zh": "我會擺好第二日着嘅衫、幫手機叉電，同埋將員工證放喺門隔籬。", "say": "staff card", "accept": [ "staff cards" ] },
+        { "id": "forget", "word": "forget", "ipa": "/fəˈɡet/", "pos": "動詞", "zh": "忘記；唔記得", "example": "Then I check the weather, so I do not forget my umbrella on a rainy morning.", "example_zh": "跟住我會睇吓天氣，咁落雨嘅朝早就唔會唔記得帶遮。", "say": "forget", "accept": [ "forgets", "forgot", "forgotten" ] },
+        { "id": "umbrella", "word": "umbrella", "ipa": "/ʌmˈbrelə/", "pos": "名詞", "zh": "雨傘；遮", "example": "Then I check the weather, so I do not forget my umbrella on a rainy morning.", "example_zh": "跟住我會睇吓天氣，咁落雨嘅朝早就唔會唔記得帶遮。", "say": "umbrella", "accept": [ "umbrellas" ] },
+        { "id": "search-for", "word": "search for", "ipa": "/ˈsɜːtʃ fɔː/", "pos": "動詞片語", "zh": "搜尋；周圍搵", "example": "I wake up without searching for things, which lets me eat breakfast slowly.", "example_zh": "我起身唔使周圍搵嘢，咁我就可以慢慢食早餐。", "say": "search for", "accept": [ "searching for", "searched for" ] },
+        { "id": "take-away", "word": "take away", "ipa": "/ˌteɪk əˈweɪ/", "pos": "動詞片語", "zh": "帶走；佔去；攞走", "example": "Does preparing the night before take away your evening rest? I do not think so.", "example_zh": "前一晚準備會唔會食咗你夜晚休息嘅時間？我唔覺得。", "say": "take away", "accept": [ "takes away", "took away" ] }
+      ]
     }
   ]
 }
