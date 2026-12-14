@@ -1105,6 +1105,24 @@
         { "id": "search-for", "word": "search for", "ipa": "/ˈsɜːtʃ fɔː/", "pos": "動詞片語", "zh": "搜尋；周圍搵", "example": "I wake up without searching for things, which lets me eat breakfast slowly.", "example_zh": "我起身唔使周圍搵嘢，咁我就可以慢慢食早餐。", "say": "search for", "accept": [ "searching for", "searched for" ] },
         { "id": "take-away", "word": "take away", "ipa": "/ˌteɪk əˈweɪ/", "pos": "動詞片語", "zh": "帶走；佔去；攞走", "example": "Does preparing the night before take away your evening rest? I do not think so.", "example_zh": "前一晚準備會唔會食咗你夜晚休息嘅時間？我唔覺得。", "say": "take away", "accept": [ "takes away", "took away" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-15 · Quieter Electric Buses",
+      "added": "2026-12-15",
+      "words": [
+        { "id": "in-the-past", "word": "in the past", "ipa": "/ˌɪn ðə ˈpɑːst/", "pos": "副詞片語", "zh": "以前；過去", "example": "In the past, a diesel bus often arrived with a loud engine and a smell of smoke.", "example_zh": "以前，柴油巴士到站嗰陣成日引擎好大聲，仲有陣煙味。", "say": "in the past", "accept": [ "in past" ] },
+        { "id": "diesel", "word": "diesel", "ipa": "/ˈdiːzl/", "pos": "名詞", "zh": "柴油", "example": "In the past, a diesel bus often arrived with a loud engine and a smell of smoke.", "example_zh": "以前，柴油巴士到站嗰陣成日引擎好大聲，仲有陣煙味。", "say": "diesel" },
+        { "id": "quieter", "word": "quieter", "ipa": "/ˈkwaɪətə/", "pos": "形容詞（比較級）", "zh": "更寧靜嘅；更靜嘅", "example": "Today, more electric buses run on busy routes, and they are much quieter.", "example_zh": "今日，繁忙路線有更多電動巴士行駛，而且佢哋靜好多。", "say": "quieter", "accept": [ "quiet" ] },
+        { "id": "bus-stop", "word": "bus stop", "ipa": "/ˈbʌs stɒp/", "pos": "名詞", "zh": "巴士站", "example": "This is good news for people who wait at the bus stop, because roadside pollution can harm our lungs.", "example_zh": "對於喺巴士站等車嘅人嚟講，呢個係好消息，因為路邊污染會傷害我哋嘅肺。", "say": "bus stop", "accept": [ "bus stops" ] },
+        { "id": "roadside-pollution", "word": "roadside pollution", "ipa": "/ˈrəʊdsaɪd pəˈluːʃn/", "pos": "名詞片語", "zh": "路邊污染", "example": "This is good news for people who wait at the bus stop, because roadside pollution can harm our lungs.", "example_zh": "對於喺巴士站等車嘅人嚟講，呢個係好消息，因為路邊污染會傷害我哋嘅肺。", "say": "roadside pollution" },
+        { "id": "lung", "word": "lung", "ipa": "/lʌŋ/", "pos": "名詞", "zh": "肺", "example": "This is good news for people who wait at the bus stop, because roadside pollution can harm our lungs.", "example_zh": "對於喺巴士站等車嘅人嚟講，呢個係好消息，因為路邊污染會傷害我哋嘅肺。", "say": "lung", "accept": [ "lungs" ] },
+        { "id": "pedestrian", "word": "pedestrian", "ipa": "/pəˈdestriən/", "pos": "名詞", "zh": "行人", "example": "Pedestrians on the pavement can also breathe fresher air.", "example_zh": "行人路上嘅行人亦可以呼吸到更新鮮嘅空氣。", "say": "pedestrian", "accept": [ "pedestrians" ] },
+        { "id": "pavement", "word": "pavement", "ipa": "/ˈpeɪvmənt/", "pos": "名詞", "zh": "行人路", "example": "Pedestrians on the pavement can also breathe fresher air.", "example_zh": "行人路上嘅行人亦可以呼吸到更新鮮嘅空氣。", "say": "pavement", "accept": [ "pavements" ] },
+        { "id": "breathe", "word": "breathe", "ipa": "/briːð/", "pos": "動詞", "zh": "呼吸", "example": "Pedestrians on the pavement can also breathe fresher air.", "example_zh": "行人路上嘅行人亦可以呼吸到更新鮮嘅空氣。", "say": "breathe", "accept": [ "breathes", "breathed", "breathing" ] },
+        { "id": "double-decker", "word": "double-decker", "ipa": "/ˌdʌbl ˈdekə/", "pos": "名詞", "zh": "雙層巴士", "example": "Last winter, I started to take an electric double-decker to the office.", "example_zh": "舊年冬天，我開始搭電動雙層巴士返寫字樓。", "say": "double-decker", "accept": [ "double decker", "double-deckers" ] },
+        { "id": "at-first", "word": "at first", "ipa": "/ət ˈfɜːst/", "pos": "副詞片語", "zh": "起初；一開始", "example": "At first, I did not notice the difference. Then I realised that I could chat with my colleague without shouting.", "example_zh": "起初，我冇留意到分別。之後我發現我可以同同事傾偈而唔使嗌。", "say": "at first" },
+        { "id": "smooth", "word": "smooth", "ipa": "/smuːð/", "pos": "形容詞", "zh": "平穩嘅；順暢嘅", "example": "The ride was smooth and quiet, which made my morning journey more relaxing.", "example_zh": "車程平穩又寧靜，令我朝早嘅路程更放鬆。", "say": "smooth" }
+      ]
     }
   ]
 }
