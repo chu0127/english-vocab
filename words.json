@@ -1123,6 +1123,21 @@
         { "id": "at-first", "word": "at first", "ipa": "/ət ˈfɜːst/", "pos": "副詞片語", "zh": "起初；一開始", "example": "At first, I did not notice the difference. Then I realised that I could chat with my colleague without shouting.", "example_zh": "起初，我冇留意到分別。之後我發現我可以同同事傾偈而唔使嗌。", "say": "at first" },
         { "id": "smooth", "word": "smooth", "ipa": "/smuːð/", "pos": "形容詞", "zh": "平穩嘅；順暢嘅", "example": "The ride was smooth and quiet, which made my morning journey more relaxing.", "example_zh": "車程平穩又寧靜，令我朝早嘅路程更放鬆。", "say": "smooth" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-16 · Winter Solstice Dinner",
+      "added": "2026-12-16",
+      "words": [
+        { "id": "winter-solstice", "word": "Winter Solstice", "ipa": "/ˌwɪntə ˈsɒlstɪs/", "pos": "名詞片語", "zh": "冬至", "example": "The Winter Solstice is the shortest day of the year, and it usually falls on 21 or 22 December.", "example_zh": "冬至係一年入面最短嘅一日，通常喺十二月二十一或者二十二號。", "say": "Winter Solstice" },
+        { "id": "public-holiday", "word": "public holiday", "ipa": "/ˌpʌblɪk ˈhɒlədeɪ/", "pos": "名詞片語", "zh": "公眾假期", "example": "Although it is not a public holiday, many families still gather for dinner that night.", "example_zh": "雖然冬至唔係公眾假期，但係好多家庭嗰晚仍然會聚埋一齊食飯。", "say": "public holiday", "accept": [ "public holidays" ] },
+        { "id": "gather", "word": "gather", "ipa": "/ˈɡæðə/", "pos": "動詞", "zh": "聚集；聚埋一齊", "example": "Although it is not a public holiday, many families still gather for dinner that night.", "example_zh": "雖然冬至唔係公眾假期，但係好多家庭嗰晚仍然會聚埋一齊食飯。", "say": "gather", "accept": [ "gathers", "gathered", "gathering" ] },
+        { "id": "by-herself", "word": "by herself", "ipa": "/baɪ hɜːˈself/", "pos": "副詞片語", "zh": "佢自己一個；獨自", "example": "In the past, my grandmother cooked the whole dinner by herself.", "example_zh": "以前，我嫲嫲一個人煮晒成餐飯。", "say": "by herself", "accept": [ "by himself", "by myself" ] },
+        { "id": "complain", "word": "complain", "ipa": "/kəmˈpleɪn/", "pos": "動詞", "zh": "投訴；抱怨", "example": "Nobody complained, and my grandmother let him choose his favourite dish first.", "example_zh": "冇人投訴，我嫲嫲仲讓佢先揀自己最鍾意嘅餸。", "say": "complain", "accept": [ "complains", "complained", "complaining" ] },
+        { "id": "childhood", "word": "childhood", "ipa": "/ˈtʃaɪldhʊd/", "pos": "名詞", "zh": "童年；細個嘅時候", "example": "At the table, we enjoy sharing stories about our childhood, which makes my grandparents smile.", "example_zh": "喺枱邊，我哋好鍾意分享細個時嘅故事，令我爺爺嫲嫲笑。", "say": "childhood" },
+        { "id": "rice-ball", "word": "rice ball", "ipa": "/ˈraɪs bɔːl/", "pos": "名詞片語", "zh": "湯圓", "example": "After dinner, my niece usually brings out sweet soup with rice balls for everyone.", "example_zh": "食完飯，我姪女通常會攞湯圓糖水出嚟俾大家食。", "say": "rice ball", "accept": [ "rice balls" ] },
+        { "id": "night-shift", "word": "night shift", "ipa": "/ˈnaɪt ʃɪft/", "pos": "名詞片語", "zh": "夜更", "example": "Some relatives work night shifts, and others live in different cities.", "example_zh": "有啲親戚要返夜更，有啲就住喺其他城市。", "say": "night shift", "accept": [ "night shifts" ] },
+        { "id": "alive", "word": "alive", "ipa": "/əˈlaɪv/", "pos": "形容詞", "zh": "延續嘅（keep … alive＝令……延續）", "example": "How do families keep this tradition alive? They can share simple jobs and invite lonely neighbours.", "example_zh": "家庭點樣令呢個傳統延續落去？佢哋可以分工做簡單嘅工作，同埋邀請孤單嘅鄰居。", "say": "alive" }
+      ]
     }
   ]
 }
