@@ -1138,6 +1138,21 @@
         { "id": "night-shift", "word": "night shift", "ipa": "/ˈnaɪt ʃɪft/", "pos": "名詞片語", "zh": "夜更", "example": "Some relatives work night shifts, and others live in different cities.", "example_zh": "有啲親戚要返夜更，有啲就住喺其他城市。", "say": "night shift", "accept": [ "night shifts" ] },
         { "id": "alive", "word": "alive", "ipa": "/əˈlaɪv/", "pos": "形容詞", "zh": "延續嘅（keep … alive＝令……延續）", "example": "How do families keep this tradition alive? They can share simple jobs and invite lonely neighbours.", "example_zh": "家庭點樣令呢個傳統延續落去？佢哋可以分工做簡單嘅工作，同埋邀請孤單嘅鄰居。", "say": "alive" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-17 · AI Draft, Check First",
+      "added": "2026-12-17",
+      "words": [
+        { "id": "overseas", "word": "overseas", "ipa": "/ˌəʊvəˈsiːz/", "pos": "形容詞", "zh": "海外嘅", "example": "I work in a small trading company and often write emails to overseas suppliers.", "example_zh": "我喺一間細貿易公司返工，成日要寫電郵俾海外供應商。", "say": "overseas" },
+        { "id": "supplier", "word": "supplier", "ipa": "/səˈplaɪə/", "pos": "名詞", "zh": "供應商", "example": "I work in a small trading company and often write emails to overseas suppliers.", "example_zh": "我喺一間細貿易公司返工，成日要寫電郵俾海外供應商。", "say": "supplier", "accept": [ "suppliers" ] },
+        { "id": "twice", "word": "twice", "ipa": "/twaɪs/", "pos": "副詞", "zh": "兩次", "example": "Since then, I read every draft twice before sending it.", "example_zh": "由嗰陣開始，我每份初稿發送之前都會睇兩次。", "say": "twice" },
+        { "id": "tone", "word": "tone", "ipa": "/təʊn/", "pos": "名詞", "zh": "語氣", "example": "I also change the tone, so the email sounds friendly but still professional.", "example_zh": "我亦會調整語氣，令封電郵聽落友善，但仍然專業。", "say": "tone" },
+        { "id": "translation", "word": "translation", "ipa": "/trænzˈleɪʃn/", "pos": "名詞", "zh": "翻譯（譯文）", "example": "Even though the translation is quick, I do not trust it completely.", "example_zh": "雖然翻譯得好快，但係我唔會完全信佢。", "say": "translation", "accept": [ "translations" ] },
+        { "id": "completely", "word": "completely", "ipa": "/kəmˈpliːtli/", "pos": "副詞", "zh": "完全地", "example": "Even though the translation is quick, I do not trust it completely.", "example_zh": "雖然翻譯得好快，但係我唔會完全信佢。", "say": "completely" },
+        { "id": "meaning", "word": "meaning", "ipa": "/ˈmiːnɪŋ/", "pos": "名詞", "zh": "意思", "example": "Some words have several meanings, and the AI may choose the wrong one.", "example_zh": "有啲字有幾個意思，AI 可能揀錯咗。", "say": "meaning", "accept": [ "meanings" ] },
+        { "id": "reputation", "word": "reputation", "ipa": "/ˌrepjuˈteɪʃn/", "pos": "名詞", "zh": "聲譽；名聲", "example": "Being careful does not take long, but it protects our reputation.", "example_zh": "小心啲唔使花好耐時間，但係可以保護我哋嘅聲譽。", "say": "reputation" },
+        { "id": "final-decision", "word": "final decision", "ipa": "/ˌfaɪnl dɪˈsɪʒn/", "pos": "名詞片語", "zh": "最後決定", "example": "In short, AI is a helpful assistant which prepares the first draft, but the final decision belongs to me.", "example_zh": "簡單嚟講，AI 係一個幫手準備初稿嘅好助手，但係最後決定由我做。", "say": "final decision" }
+      ]
     }
   ]
 }
