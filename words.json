@@ -1153,6 +1153,24 @@
         { "id": "reputation", "word": "reputation", "ipa": "/ˌrepjuˈteɪʃn/", "pos": "名詞", "zh": "聲譽；名聲", "example": "Being careful does not take long, but it protects our reputation.", "example_zh": "小心啲唔使花好耐時間，但係可以保護我哋嘅聲譽。", "say": "reputation" },
         { "id": "final-decision", "word": "final decision", "ipa": "/ˌfaɪnl dɪˈsɪʒn/", "pos": "名詞片語", "zh": "最後決定", "example": "In short, AI is a helpful assistant which prepares the first draft, but the final decision belongs to me.", "example_zh": "簡單嚟講，AI 係一個幫手準備初稿嘅好助手，但係最後決定由我做。", "say": "final decision" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-18 · Use Your Annual Leave",
+      "added": "2026-12-18",
+      "words": [
+        { "id": "annual-leave", "word": "annual leave", "ipa": "/ˌænjuəl ˈliːv/", "pos": "名詞片語", "zh": "年假", "example": "Many Hong Kong workers have annual leave, but they do not always use it.", "example_zh": "好多香港打工仔都有年假，但係佢哋唔係次次都會用晒。", "say": "annual leave" },
+        { "id": "afterwards", "word": "afterwards", "ipa": "/ˈɑːftəwədz/", "pos": "副詞", "zh": "之後；其後", "example": "How long did it take me to catch up afterwards? Almost two weeks, and I did not feel rested at all.", "example_zh": "之後我用咗幾耐先追返晒啲工作？差唔多兩個星期，而且我完全冇覺得休息到。", "say": "afterwards" },
+        { "id": "catch-up", "word": "catch up", "ipa": "/ˌkætʃ ˈʌp/", "pos": "動詞片語", "zh": "追返（進度／落後嘅工作）", "example": "How long did it take me to catch up afterwards? Almost two weeks, and I did not feel rested at all.", "example_zh": "之後我用咗幾耐先追返晒啲工作？差唔多兩個星期，而且我完全冇覺得休息到。", "say": "catch up" },
+        { "id": "rested", "word": "rested", "ipa": "/ˈrestɪd/", "pos": "形容詞", "zh": "休息夠嘅；精神回復咗嘅", "example": "How long did it take me to catch up afterwards? Almost two weeks, and I did not feel rested at all.", "example_zh": "之後我用咗幾耐先追返晒啲工作？差唔多兩個星期，而且我完全冇覺得休息到。", "say": "rested" },
+        { "id": "unfinished", "word": "unfinished", "ipa": "/ʌnˈfɪnɪʃt/", "pos": "形容詞", "zh": "未完成嘅", "example": "In the end, I took five days off in one busy week, which left lots of unfinished work.", "example_zh": "最後，我喺一個好忙嘅星期一次過放咗五日假，留低一大堆未做完嘅嘢。", "say": "unfinished" },
+        { "id": "notes", "word": "notes", "ipa": "/nəʊts/", "pos": "名詞（眾數）", "zh": "筆記；備忘", "example": "Before I go on leave, I finish urgent tasks and leave clear notes for my team.", "example_zh": "放假之前，我會做完緊急嘅工作，同埋留低清楚嘅筆記俾我個團隊。", "say": "notes", "accept": [ "note" ] },
+        { "id": "non-stop", "word": "non-stop", "ipa": "/ˌnɒnˈstɒp/", "pos": "副詞", "zh": "不停咁；冇停過", "example": "In short, annual leave is part of a healthy life, not a reward for working non-stop.", "example_zh": "簡單嚟講，年假係健康生活嘅一部分，唔係不停咁做先換到嘅獎勵。", "say": "non-stop", "accept": [ "nonstop" ] },
+        { "id": "mistakes", "word": "mistakes", "ipa": "/mɪˈsteɪks/", "pos": "名詞（眾數）", "zh": "錯誤", "example": "Employers should also let staff use their leave without guilt, because rested workers make fewer mistakes.", "example_zh": "僱主亦應該俾員工放心咁放年假，因為休息夠嘅員工會少啲出錯。", "say": "mistakes", "accept": [ "mistake" ] },
+        { "id": "tasks", "word": "tasks", "ipa": "/tɑːsks/", "pos": "名詞（眾數）", "zh": "工作；任務", "example": "Before I go on leave, I finish urgent tasks and leave clear notes for my team.", "example_zh": "放假之前，我會做完緊急嘅工作，同埋留低清楚嘅筆記俾我個團隊。", "say": "tasks", "accept": [ "task" ] },
+        { "id": "spring", "word": "spring", "ipa": "/sprɪŋ/", "pos": "名詞", "zh": "春天", "example": "I book a few days in spring and summer, before I become exhausted.", "example_zh": "我會喺春天同夏天各請幾日假，喺攰到頂之前休息。", "say": "spring" },
+        { "id": "relax", "word": "relax", "ipa": "/rɪˈlæks/", "pos": "動詞", "zh": "放鬆", "example": "Being away from the office lets me relax, making me more patient when I return to work.", "example_zh": "離開辦公室，令我可以放鬆，返工嗰陣亦會有耐性啲。", "say": "relax" },
+        { "id": "harbour", "word": "harbour", "ipa": "/ˈhɑːbə/", "pos": "名詞", "zh": "海港；海旁", "example": "I sleep a little longer, cook breakfast slowly and walk along the harbour with my family.", "example_zh": "我會瞓耐啲，慢慢煮早餐，同埋同屋企人沿住海旁散步。", "say": "harbour", "accept": [ "harbor" ] }
+      ]
     }
   ]
 }
