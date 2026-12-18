@@ -1171,6 +1171,23 @@
         { "id": "relax", "word": "relax", "ipa": "/rɪˈlæks/", "pos": "動詞", "zh": "放鬆", "example": "Being away from the office lets me relax, making me more patient when I return to work.", "example_zh": "離開辦公室，令我可以放鬆，返工嗰陣亦會有耐性啲。", "say": "relax" },
         { "id": "harbour", "word": "harbour", "ipa": "/ˈhɑːbə/", "pos": "名詞", "zh": "海港；海旁", "example": "I sleep a little longer, cook breakfast slowly and walk along the harbour with my family.", "example_zh": "我會瞓耐啲，慢慢煮早餐，同埋同屋企人沿住海旁散步。", "say": "harbour", "accept": [ "harbor" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-19 · Saturday Study Group",
+      "added": "2026-12-19",
+      "words": [
+        { "id": "study-group", "word": "study group", "ipa": "/ˈstʌdi ɡruːp/", "pos": "名詞片語", "zh": "溫書小組；學習小組", "example": "Do adult learners need classmates outside class? Yes, because a study group makes revision easier.", "example_zh": "成人學生需唔需要喺課堂以外有同學仔？需要，因為溫書小組令溫習容易啲。", "say": "study group" },
+        { "id": "classmate", "word": "classmate", "ipa": "/ˈklɑːsmeɪt/", "pos": "名詞", "zh": "同學", "example": "This term, I meet three classmates at a public library every Saturday morning.", "example_zh": "今個學期，我每個星期六朝早都會同三個同學仔喺公共圖書館見面。", "say": "classmate", "accept": [ "classmates" ] },
+        { "id": "library", "word": "library", "ipa": "/ˈlaɪbrəri/", "pos": "名詞", "zh": "圖書館", "example": "This term, I meet three classmates at a public library every Saturday morning.", "example_zh": "今個學期，我每個星期六朝早都會同三個同學仔喺公共圖書館見面。", "say": "library" },
+        { "id": "term", "word": "term", "ipa": "/tɜːm/", "pos": "名詞", "zh": "學期", "example": "Last term, I studied alone and often left my revision until the night before a test.", "example_zh": "上一個學期，我一個人溫書，成日將溫習拖到測驗前一晚先做。", "say": "term" },
+        { "id": "alone", "word": "alone", "ipa": "/əˈləʊn/", "pos": "副詞／形容詞", "zh": "獨自；一個人", "example": "Last term, I studied alone and often left my revision until the night before a test.", "example_zh": "上一個學期，我一個人溫書，成日將溫習拖到測驗前一晚先做。", "say": "alone" },
+        { "id": "confused", "word": "confused", "ipa": "/kənˈfjuːzd/", "pos": "形容詞", "zh": "迷惘嘅；搞唔清楚嘅", "example": "How long did I stay confused about one grammar point? Three weeks, and I did not enjoy studying.", "example_zh": "我對一個文法重點迷惘咗幾耐？三個星期，而且我唔享受溫書。", "say": "confused" },
+        { "id": "past-papers", "word": "past papers", "ipa": "/ˌpɑːst ˈpeɪpəz/", "pos": "名詞片語（眾數）", "zh": "舊試題；歷屆試卷", "example": "Each of us explains one topic, and then we do past papers together.", "example_zh": "我哋每個人都會講解一個課題，之後一齊做舊試題。", "say": "past papers", "accept": [ "past paper" ] },
+        { "id": "explain", "word": "explain", "ipa": "/ɪkˈspleɪn/", "pos": "動詞", "zh": "解釋；講解", "example": "Each of us explains one topic, and then we do past papers together.", "example_zh": "我哋每個人都會講解一個課題，之後一齊做舊試題。", "say": "explain", "accept": [ "explains" ] },
+        { "id": "goal", "word": "goal", "ipa": "/ɡəʊl/", "pos": "名詞", "zh": "目標", "example": "Although our jobs are very different, we share the same goal, which makes every meeting useful.", "example_zh": "雖然我哋嘅工作好唔同，但係我哋有同一個目標，令每次見面都有用。", "say": "goal" },
+        { "id": "correct", "word": "correct", "ipa": "/kəˈrekt/", "pos": "動詞", "zh": "改正；糾正", "example": "My classmates let me see my mistakes early, allowing me to correct them before exams.", "example_zh": "我啲同學仔令我及早見到自己嘅錯誤，讓我喺考試前改正。", "say": "correct" },
+        { "id": "exam", "word": "exam", "ipa": "/ɪɡˈzæm/", "pos": "名詞", "zh": "考試", "example": "My classmates let me see my mistakes early, allowing me to correct them before exams.", "example_zh": "我啲同學仔令我及早見到自己嘅錯誤，讓我喺考試前改正。", "say": "exam" }
+      ]
     }
   ]
 }
