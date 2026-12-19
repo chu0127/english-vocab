@@ -1188,6 +1188,24 @@
         { "id": "correct", "word": "correct", "ipa": "/kəˈrekt/", "pos": "動詞", "zh": "改正；糾正", "example": "My classmates let me see my mistakes early, allowing me to correct them before exams.", "example_zh": "我啲同學仔令我及早見到自己嘅錯誤，讓我喺考試前改正。", "say": "correct" },
         { "id": "exam", "word": "exam", "ipa": "/ɪɡˈzæm/", "pos": "名詞", "zh": "考試", "example": "My classmates let me see my mistakes early, allowing me to correct them before exams.", "example_zh": "我啲同學仔令我及早見到自己嘅錯誤，讓我喺考試前改正。", "say": "exam" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-20 · Minibus Ride Home",
+      "added": "2026-12-20",
+      "words": [
+        { "id": "minibus", "word": "minibus", "ipa": "/ˈmɪnibʌs/", "pos": "名詞", "zh": "小巴", "example": "After work, they often take the train first then change to a minibus for the last stretch home.", "example_zh": "放工之後，佢哋通常會先搭港鐵，再轉小巴，完成返屋企最後一段路。", "say": "minibus", "accept": [ "minibuses" ] },
+        { "id": "last-stretch", "word": "last stretch", "ipa": "/ˌlɑːst ˈstretʃ/", "pos": "名詞片語", "zh": "最後一段路", "example": "After work, they often take the train first then change to a minibus for the last stretch home.", "example_zh": "放工之後，佢哋通常會先搭港鐵，再轉小巴，完成返屋企最後一段路。", "say": "last stretch" },
+        { "id": "connect", "word": "connect", "ipa": "/kəˈnekt/", "pos": "動詞", "zh": "連接", "example": "Does this short ride matter? Yes, because it connects quiet estates with the busy railway.", "example_zh": "呢段短短嘅車程重唔重要？重要，因為佢將寧靜嘅屋苑同繁忙嘅鐵路連接埋一齊。", "say": "connect", "accept": [ "connects" ] },
+        { "id": "hillside", "word": "hillside", "ipa": "/ˈhɪlsaɪd/", "pos": "名詞／形容詞", "zh": "山坡；半山", "example": "I live on a hillside estate, so I take a green minibus home every weekday evening.", "example_zh": "我住喺半山嘅屋苑，所以每個平日夜晚我都會搭綠色小巴返屋企。", "say": "hillside" },
+        { "id": "seat", "word": "seat", "ipa": "/siːt/", "pos": "名詞", "zh": "座位", "example": "The minibus does not stay long at the stop, and it usually leaves when most seats are taken.", "example_zh": "小巴唔會喺站頭停好耐，通常大部分座位坐滿就會開車。", "say": "seat", "accept": [ "seats" ] },
+        { "id": "sign", "word": "sign", "ipa": "/saɪn/", "pos": "名詞", "zh": "指示牌；標誌", "example": "Where do I catch it? Outside the station exit, beside a small green sign.", "example_zh": "我喺邊度上車？喺港鐵站出口外面，一個細細嘅綠色牌旁邊。", "say": "sign" },
+        { "id": "get-off", "word": "get off", "ipa": "/ˌɡet ˈɒf/", "pos": "片語動詞", "zh": "落車", "example": "At first, I did not know when to get off.", "example_zh": "起初，我唔知道幾時要落車。", "say": "get off" },
+        { "id": "driver", "word": "driver", "ipa": "/ˈdraɪvə/", "pos": "名詞", "zh": "司機", "example": "The driver does not stop at every stop unless a passenger asks.", "example_zh": "司機唔會每個站都停，除非有乘客要求。", "say": "driver" },
+        { "id": "call-out", "word": "call out", "ipa": "/ˌkɔːl ˈaʊt/", "pos": "片語動詞", "zh": "大聲叫；叫出嚟", "example": "Now I listen for the stop names and call out before my building, allowing the driver to slow down in time.", "example_zh": "而家我會留意站名，喺我棟樓之前叫一聲，讓司機及時減速。", "say": "call out" },
+        { "id": "narrow", "word": "narrow", "ipa": "/ˈnærəʊ/", "pos": "形容詞", "zh": "窄嘅", "example": "Although the minibus is smaller than a bus, it can climb narrow roads that large buses avoid.", "example_zh": "雖然小巴細過巴士，但係佢可以爬上大巴士唔會行嘅窄路。", "say": "narrow" },
+        { "id": "route", "word": "route", "ipa": "/ruːt/", "pos": "名詞", "zh": "路線", "example": "Some routes do not run late at night, so I check the last departure before I stay out.", "example_zh": "有啲路線夜深就冇車，所以我夜晚出街之前會睇清楚尾班車時間。", "say": "route", "accept": [ "routes" ] },
+        { "id": "departure", "word": "departure", "ipa": "/dɪˈpɑːtʃə/", "pos": "名詞", "zh": "開車；出發（時間）", "example": "Some routes do not run late at night, so I check the last departure before I stay out.", "example_zh": "有啲路線夜深就冇車，所以我夜晚出街之前會睇清楚尾班車時間。", "say": "departure" }
+      ]
     }
   ]
 }
