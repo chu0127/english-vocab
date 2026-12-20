@@ -1206,6 +1206,24 @@
         { "id": "route", "word": "route", "ipa": "/ruːt/", "pos": "名詞", "zh": "路線", "example": "Some routes do not run late at night, so I check the last departure before I stay out.", "example_zh": "有啲路線夜深就冇車，所以我夜晚出街之前會睇清楚尾班車時間。", "say": "route", "accept": [ "routes" ] },
         { "id": "departure", "word": "departure", "ipa": "/dɪˈpɑːtʃə/", "pos": "名詞", "zh": "開車；出發（時間）", "example": "Some routes do not run late at night, so I check the last departure before I stay out.", "example_zh": "有啲路線夜深就冇車，所以我夜晚出街之前會睇清楚尾班車時間。", "say": "departure" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-21 · Reading Food Labels",
+      "added": "2026-12-21",
+      "words": [
+        { "id": "bottled", "word": "bottled", "ipa": "/ˈbɒtld/", "pos": "形容詞", "zh": "樽裝嘅", "example": "Many busy adults in Hong Kong buy a bottled drink on the way to work.", "example_zh": "好多忙碌嘅香港成人都會喺返工路上買一支樽裝飲品。", "say": "bottled" },
+        { "id": "salt", "word": "salt", "ipa": "/sɔːlt/", "pos": "名詞", "zh": "鹽；鹽分", "example": "The label lists energy, sugar and salt, usually per 100 millilitres and per serving.", "example_zh": "標籤會列出能量、糖同鹽，通常以每 100 毫升同每份計算。", "say": "contain", "accept": [ "contains" ] },
+        { "id": "convenience-store", "word": "convenience store", "ipa": "/kənˈviːniəns stɔː/", "pos": "名詞片語", "zh": "便利店", "example": "I used to grab a lemon tea from the convenience store every afternoon.", "example_zh": "以前我每個下晝都會喺便利店買一支檸檬茶。", "say": "convenience store" },
+        { "id": "label", "word": "label", "ipa": "/ˈleɪbl/", "pos": "名詞", "zh": "標籤", "example": "I did not read the label, because I only looked at the price and the flavour.", "example_zh": "我冇睇標籤，因為我只係睇價錢同味道。", "say": "label", "accept": [ "labels" ] },
+        { "id": "flavour", "word": "flavour", "ipa": "/ˈfleɪvə/", "pos": "名詞", "zh": "味道；口味", "example": "I did not read the label, because I only looked at the price and the flavour.", "example_zh": "我冇睇標籤，因為我只係睇價錢同味道。", "say": "flavour", "accept": [ "flavor" ] },
+        { "id": "nutrition", "word": "nutrition", "ipa": "/njuˈtrɪʃn/", "pos": "名詞", "zh": "營養", "example": "I turned the bottle around and read the nutrition label, which showed more sugar than I expected.", "example_zh": "我將樽轉過嚟，睇咗營養標籤，上面顯示嘅糖分比我預計多。", "say": "nutrition" },
+        { "id": "package", "word": "package", "ipa": "/ˈpækɪdʒ/", "pos": "名詞", "zh": "包裝", "example": "Where can you find this information? On the back or the side of the package.", "example_zh": "喺邊度可以搵到呢啲資料？喺包裝嘅背面或者側面。", "say": "package" },
+        { "id": "serving", "word": "serving", "ipa": "/ˈsɜːvɪŋ/", "pos": "名詞", "zh": "一份（食物或飲品嘅份量）", "example": "The label lists energy, sugar and salt, usually per 100 millilitres and per serving.", "example_zh": "標籤會列出能量、糖同鹽，通常以每 100 毫升同每份計算。", "say": "serving" },
+        { "id": "price", "word": "price", "ipa": "/praɪs/", "pos": "名詞", "zh": "價錢", "example": "I did not read the label, because I only looked at the price and the flavour.", "example_zh": "我冇睇標籤，因為我只係睇價錢同味道。", "say": "compare" },
+        { "id": "unsweetened", "word": "unsweetened", "ipa": "/ʌnˈswiːtnd/", "pos": "形容詞", "zh": "無加糖嘅", "example": "I now prefer choosing unsweetened tea or water, even though sweet drinks are often on promotion.", "example_zh": "雖然甜飲成日做緊推廣，我而家都寧願揀無糖茶或者水。", "say": "unsweetened" },
+        { "id": "promotion", "word": "promotion", "ipa": "/prəˈməʊʃn/", "pos": "名詞", "zh": "推廣；促銷", "example": "I now prefer choosing unsweetened tea or water, even though sweet drinks are often on promotion.", "example_zh": "雖然甜飲成日做緊推廣，我而家都寧願揀無糖茶或者水。", "say": "promotion", "accept": [ "promotions" ] },
+        { "id": "treat", "word": "treat", "ipa": "/triːt/", "pos": "名詞", "zh": "享受；獎勵自己嘅嘢（例如零食甜品）", "example": "Being careful with sugar does not mean giving up every treat.", "example_zh": "小心糖分唔代表要放棄所有享受。", "say": "treat", "accept": [ "treats" ] }
+      ]
     }
   ]
 }
