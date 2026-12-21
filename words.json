@@ -1224,6 +1224,24 @@
         { "id": "promotion", "word": "promotion", "ipa": "/prəˈməʊʃn/", "pos": "名詞", "zh": "推廣；促銷", "example": "I now prefer choosing unsweetened tea or water, even though sweet drinks are often on promotion.", "example_zh": "雖然甜飲成日做緊推廣，我而家都寧願揀無糖茶或者水。", "say": "promotion", "accept": [ "promotions" ] },
         { "id": "treat", "word": "treat", "ipa": "/triːt/", "pos": "名詞", "zh": "享受；獎勵自己嘅嘢（例如零食甜品）", "example": "Being careful with sugar does not mean giving up every treat.", "example_zh": "小心糖分唔代表要放棄所有享受。", "say": "treat", "accept": [ "treats" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-22 · Badminton Class",
+      "added": "2026-12-22",
+      "words": [
+        { "id": "enrol", "word": "enrol", "ipa": "/ɪnˈrəʊl/", "pos": "動詞", "zh": "報讀；報名參加", "example": "Last month, I enrolled in a beginner badminton class at the community sports centre near my home.", "example_zh": "上個月，我喺屋企附近嘅社區體育館報讀咗一個羽毛球初班。", "accept": [ "enroll", "enrolled" ] },
+        { "id": "badminton", "word": "badminton", "ipa": "/ˈbædmɪntən/", "pos": "名詞", "zh": "羽毛球（運動）", "example": "I had not played badminton since secondary school, so I felt a little nervous on the first evening.", "example_zh": "我自從中學之後就冇打過羽毛球，所以第一晚我有少少緊張。" },
+        { "id": "instructor", "word": "instructor", "ipa": "/ɪnˈstrʌktə/", "pos": "名詞", "zh": "導師；教練", "example": "The instructor does not expect perfect shots.", "example_zh": "教練唔會要求我哋每一球都打得完美。" },
+        { "id": "racket", "word": "racket", "ipa": "/ˈrækɪt/", "pos": "名詞", "zh": "（羽毛球、網球）球拍", "example": "Instead, she shows us how to hold the racket and hit the shuttlecock gently, step by step.", "example_zh": "相反，佢會一步一步教我哋點樣握拍同輕輕咁擊球。", "accept": [ "racquet" ] },
+        { "id": "shuttlecock", "word": "shuttlecock", "ipa": "/ˈʃʌtlkɒk/", "pos": "名詞", "zh": "羽毛球（個波）", "example": "I now enjoy practising with a partner, even though I still miss the shuttlecock sometimes.", "example_zh": "雖然我有時仲會打唔中個羽毛球，但我而家好鍾意同拍檔一齊練習。" },
+        { "id": "partner", "word": "partner", "ipa": "/ˈpɑːtnə/", "pos": "名詞", "zh": "拍檔；同伴", "example": "I now enjoy practising with a partner, even though I still miss the shuttlecock sometimes.", "example_zh": "雖然我有時仲會打唔中個羽毛球，但我而家好鍾意同拍檔一齊練習。" },
+        { "id": "session", "word": "session", "ipa": "/ˈseʃn/", "pos": "名詞", "zh": "一節（課堂、練習）", "example": "The instructor lets us play short matches at the end of each session, making the class more enjoyable.", "example_zh": "每堂尾教練會俾我哋打短短嘅比賽，令堂上更加好玩。" },
+        { "id": "lesson", "word": "lesson", "ipa": "/ˈlesn/", "pos": "名詞", "zh": "一堂課", "example": "How much does it cost? Only a few dozen dollars for each lesson, which is cheaper than a private gym.", "example_zh": "要幾多錢？每堂只係幾十蚊，比私人健身室平。" },
+        { "id": "gently", "word": "gently", "ipa": "/ˈdʒentli/", "pos": "副詞", "zh": "輕輕地；溫和地", "example": "Instead, she shows us how to hold the racket and hit the shuttlecock gently, step by step.", "example_zh": "相反，佢會一步一步教我哋點樣握拍同輕輕咁擊球。" },
+        { "id": "sweat", "word": "sweat", "ipa": "/swet/", "pos": "動詞", "zh": "流汗", "example": "Still, it gives busy adults a regular reason to move, sweat and meet new friends.", "example_zh": "不過，佢俾忙碌嘅成人一個固定嘅理由去郁動、流汗同識新朋友。" },
+        { "id": "secondary-school", "word": "secondary school", "ipa": "/ˈsekəndri skuːl/", "pos": "名詞片語", "zh": "中學", "example": "I had not played badminton since secondary school, so I felt a little nervous on the first evening.", "example_zh": "我自從中學之後就冇打過羽毛球，所以第一晚我有少少緊張。" },
+        { "id": "a-few-dozen", "word": "a few dozen", "ipa": "/ə fjuː ˈdʌzn/", "pos": "數量片語", "zh": "幾十（個）", "example": "How much does it cost? Only a few dozen dollars for each lesson, which is cheaper than a private gym.", "example_zh": "要幾多錢？每堂只係幾十蚊，比私人健身室平。" }
+      ]
     }
   ]
 }
