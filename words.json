@@ -1242,6 +1242,24 @@
         { "id": "secondary-school", "word": "secondary school", "ipa": "/ˈsekəndri skuːl/", "pos": "名詞片語", "zh": "中學", "example": "I had not played badminton since secondary school, so I felt a little nervous on the first evening.", "example_zh": "我自從中學之後就冇打過羽毛球，所以第一晚我有少少緊張。" },
         { "id": "a-few-dozen", "word": "a few dozen", "ipa": "/ə fjuː ˈdʌzn/", "pos": "數量片語", "zh": "幾十（個）", "example": "How much does it cost? Only a few dozen dollars for each lesson, which is cheaper than a private gym.", "example_zh": "要幾多錢？每堂只係幾十蚊，比私人健身室平。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-23 · Office Christmas Party",
+      "added": "2026-12-23",
+      "words": [
+        { "id": "festive", "word": "festive", "ipa": "/ˈfestɪv/", "pos": "形容詞", "zh": "節日嘅；有節日氣氛嘅", "example": "Of course, the festive season does not bring the same joy to everyone.", "example_zh": "當然，節日氣氛唔會帶俾每個人一樣嘅快樂。" },
+        { "id": "lucky-draw", "word": "lucky draw", "ipa": "/ˌlʌki ˈdrɔː/", "pos": "名詞片語", "zh": "幸運大抽獎", "example": "Colleagues share food, play games and enjoy a lucky draw.", "example_zh": "同事一齊食嘢、玩遊戲，仲有幸運大抽獎。", "accept": [ "lucky draws" ] },
+        { "id": "invitation", "word": "invitation", "ipa": "/ˌɪnvɪˈteɪʃn/", "pos": "名詞", "zh": "邀請", "example": "An invitation is usually friendly, and nobody should feel forced to attend.", "example_zh": "邀請通常都係好意，唔應該有人覺得被逼要出席。" },
+        { "id": "attend", "word": "attend", "ipa": "/əˈtend/", "pos": "動詞", "zh": "出席；參加", "example": "An invitation is usually friendly, and nobody should feel forced to attend.", "example_zh": "邀請通常都係好意，唔應該有人覺得被逼要出席。" },
+        { "id": "secret-santa", "word": "Secret Santa", "ipa": "/ˌsiːkrət ˈsæntə/", "pos": "名詞片語", "zh": "秘密聖誕老人（交換禮物遊戲）", "example": "Last year, my department organised a Secret Santa gift exchange.", "example_zh": "舊年，我哋部門搞咗一個秘密聖誕老人交換禮物。" },
+        { "id": "gift", "word": "gift", "ipa": "/ɡɪft/", "pos": "名詞", "zh": "禮物", "example": "Each person bought a small gift under one hundred dollars, and we did not have to spend more.", "example_zh": "每個人買一份一百蚊以下嘅小禮物，我哋唔使使多過呢個數。" },
+        { "id": "department", "word": "department", "ipa": "/dɪˈpɑːtmənt/", "pos": "名詞", "zh": "部門", "example": "Last year, my department organised a Secret Santa gift exchange.", "example_zh": "舊年，我哋部門搞咗一個秘密聖誕老人交換禮物。" },
+        { "id": "at-ease", "word": "at ease", "ipa": "/ət ˈiːz/", "pos": "形容詞片語", "zh": "自在；輕鬆；唔拘束", "example": "Her words made everyone feel at ease, even though a few of us were shy.", "example_zh": "佢呢番說話令大家都覺得輕鬆，雖然我哋有幾個人比較怕醜。" },
+        { "id": "shy", "word": "shy", "ipa": "/ʃaɪ/", "pos": "形容詞", "zh": "怕醜；害羞", "example": "Her words made everyone feel at ease, even though a few of us were shy.", "example_zh": "佢呢番說話令大家都覺得輕鬆，雖然我哋有幾個人比較怕醜。" },
+        { "id": "recharge", "word": "recharge", "ipa": "/ˌriːˈtʃɑːdʒ/", "pos": "動詞", "zh": "叉電；恢復精神", "example": "How long did I stay outside? Only a short while, but it helped me recharge.", "example_zh": "我喺外面待咗幾耐？只係一陣間，但係幫我叉返電。" },
+        { "id": "festive-season", "word": "festive season", "ipa": "/ˌfestɪv ˈsiːzn/", "pos": "名詞片語", "zh": "聖誕節慶季節；節日季節", "example": "Of course, the festive season does not bring the same joy to everyone.", "example_zh": "當然，節日氣氛唔會帶俾每個人一樣嘅快樂。" },
+        { "id": "gathering", "word": "gathering", "ipa": "/ˈɡæðərɪŋ/", "pos": "名詞", "zh": "聚會", "example": "In short, a Christmas gathering should let people relax, not add pressure to an already busy December.", "example_zh": "簡單嚟講，聖誕聚會應該令人放鬆，而唔係喺本身已經好忙嘅十二月再加壓力。" }
+      ]
     }
   ]
 }
