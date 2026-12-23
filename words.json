@@ -1260,6 +1260,21 @@
         { "id": "festive-season", "word": "festive season", "ipa": "/ˌfestɪv ˈsiːzn/", "pos": "名詞片語", "zh": "聖誕節慶季節；節日季節", "example": "Of course, the festive season does not bring the same joy to everyone.", "example_zh": "當然，節日氣氛唔會帶俾每個人一樣嘅快樂。" },
         { "id": "gathering", "word": "gathering", "ipa": "/ˈɡæðərɪŋ/", "pos": "名詞", "zh": "聚會", "example": "In short, a Christmas gathering should let people relax, not add pressure to an already busy December.", "example_zh": "簡單嚟講，聖誕聚會應該令人放鬆，而唔係喺本身已經好忙嘅十二月再加壓力。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-24 · Phone Charging Basket",
+      "added": "2026-12-24",
+      "words": [
+        { "id": "charging-basket", "word": "charging basket", "ipa": "/ˈtʃɑːdʒɪŋ ˌbɑːskɪt/", "pos": "名詞片語", "zh": "充電籃（集中擺手機充電嘅籃）", "example": "Before sleep, everyone puts their phone in a charging basket in the living room.", "example_zh": "瞓覺前，每個人都將手機放入客廳嘅充電籃。" },
+        { "id": "agreement", "word": "agreement", "ipa": "/əˈɡriːmənt/", "pos": "名詞", "zh": "協議；約定", "example": "My neighbour tried this agreement with her teenage son last month.", "example_zh": "我隔籬鄰舍上個月同佢個十幾歲嘅仔試過呢個約定。" },
+        { "id": "teenage", "word": "teenage", "ipa": "/ˈtiːneɪdʒ/", "pos": "形容詞", "zh": "青少年嘅；十幾歲嘅", "example": "My neighbour tried this agreement with her teenage son last month.", "example_zh": "我隔籬鄰舍上個月同佢個十幾歲嘅仔試過呢個約定。" },
+        { "id": "fair", "word": "fair", "ipa": "/feə/", "pos": "形容詞", "zh": "公平嘅", "example": "The rule is fair because parents follow it too, not only the children.", "example_zh": "呢條規則公平，因為父母都會跟，唔係淨係叫子女跟。" },
+        { "id": "shelf", "word": "shelf", "ipa": "/ʃelf/", "pos": "名詞", "zh": "架；層架", "example": "Where should the basket go? A shelf near the front door is usually enough.", "example_zh": "個籃應該放喺邊？通常放喺大門附近嘅架上面就夠。", "accept": [ "shelves" ] },
+        { "id": "admit", "word": "admit", "ipa": "/ədˈmɪt/", "pos": "動詞", "zh": "承認", "example": "After a few nights, he admitted that he slept better, even though he missed his games at first.", "example_zh": "過咗幾晚，佢承認自己瞓得好咗，雖然起初佢掛住玩遊戲。" },
+        { "id": "punish", "word": "punish", "ipa": "/ˈpʌnɪʃ/", "pos": "動詞", "zh": "懲罰", "example": "In short, a simple evening rule should help the family rest, not punish anyone.", "example_zh": "簡單嚟講，一條簡單嘅夜晚規則應該幫一家人休息，而唔係懲罰任何人。" },
+        { "id": "late-night", "word": "late-night", "ipa": "/ˌleɪt ˈnaɪt/", "pos": "形容詞", "zh": "深夜嘅", "example": "Do all families have this problem? No, but many parents worry about late-night scrolling.", "example_zh": "係咪所有家庭都有呢個問題？唔係，不過好多父母都擔心深夜碌手機。" },
+        { "id": "battery", "word": "battery", "ipa": "/ˈbætri/", "pos": "名詞", "zh": "電池", "example": "In the morning, each person collects a phone with a full battery.", "example_zh": "朝早，每個人拎返一部充滿電嘅手機。" }
+      ]
     }
   ]
 }
