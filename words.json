@@ -1275,6 +1275,20 @@
         { "id": "late-night", "word": "late-night", "ipa": "/ˌleɪt ˈnaɪt/", "pos": "形容詞", "zh": "深夜嘅", "example": "Do all families have this problem? No, but many parents worry about late-night scrolling.", "example_zh": "係咪所有家庭都有呢個問題？唔係，不過好多父母都擔心深夜碌手機。" },
         { "id": "battery", "word": "battery", "ipa": "/ˈbætri/", "pos": "名詞", "zh": "電池", "example": "In the morning, each person collects a phone with a full battery.", "example_zh": "朝早，每個人拎返一部充滿電嘅手機。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-25 · Parcel Locker Pickup",
+      "added": "2026-12-25",
+      "words": [
+        { "id": "depot", "word": "depot", "ipa": "/ˈdepəʊ/", "pos": "名詞", "zh": "貨倉；倉庫", "example": "The courier often arrives when nobody is at home, so the parcel returns to the depot.", "example_zh": "速遞員通常喺冇人喺屋企嗰陣到，個包裹就會送返去貨倉。" },
+        { "id": "collect", "word": "collect", "ipa": "/kəˈlekt/", "pos": "動詞", "zh": "領取；收集", "example": "Where can a busy shopper collect an online order after work?", "example_zh": "一個忙碌嘅購物者放工之後可以喺邊度攞網購嘅貨？" },
+        { "id": "pickup-locker", "word": "pickup locker", "ipa": "/ˈpɪkʌp ˌlɒkə/", "pos": "名詞片語", "zh": "自取智能櫃", "example": "One practical choice is to send the parcel to a pickup locker near home.", "example_zh": "一個實際嘅選擇，係將包裹送到屋企附近嘅自取智能櫃。", "accept": [ "pick-up locker", "pickup lockers" ] },
+        { "id": "locker", "word": "locker", "ipa": "/ˈlɒkə/", "pos": "名詞", "zh": "儲物櫃；智能櫃", "example": "Many MTR stations and shopping centres now have rows of these lockers.", "example_zh": "好多港鐵站同商場而家都有一排排呢啲智能櫃。", "accept": [ "lockers" ] },
+        { "id": "household-goods", "word": "household goods", "ipa": "/ˌhaʊshəʊld ˈɡʊdz/", "pos": "名詞片語", "zh": "家居用品", "example": "Many working adults in Hong Kong buy clothes, books and household goods online.", "example_zh": "好多香港在職成人都會喺網上買衫、買書同買家居用品。" },
+        { "id": "gloves", "word": "gloves", "ipa": "/ɡlʌvz/", "pos": "名詞（眾數）", "zh": "手套", "example": "Last week I ordered a pair of winter gloves and chose a locker at my local station.", "example_zh": "上星期我喺網上訂咗一對冬天手套，揀咗喺附近港鐵站嘅智能櫃。" },
+        { "id": "damaged", "word": "damaged", "ipa": "/ˈdæmɪdʒd/", "pos": "形容詞", "zh": "損壞咗嘅；爛咗嘅", "example": "If the box is damaged, they can take a photo and contact the seller at once.", "example_zh": "如果個箱爛咗，佢哋可以影張相，即刻聯絡賣家。" },
+        { "id": "on-the-way-home", "word": "on the way home", "ipa": "/ɒn ðə ˌweɪ ˈhəʊm/", "pos": "片語", "zh": "喺返屋企路上", "example": "Did I collect it on the first day? Yes, I collected it on the way home, even though I was tired.", "example_zh": "我係咪第一日就去攞？係，我喺返屋企路上順手攞咗，雖然我好攰。", "say": "on the way home" }
+      ]
     }
   ]
 }
