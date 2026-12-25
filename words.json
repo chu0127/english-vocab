@@ -1289,6 +1289,24 @@
         { "id": "damaged", "word": "damaged", "ipa": "/ˈdæmɪdʒd/", "pos": "形容詞", "zh": "損壞咗嘅；爛咗嘅", "example": "If the box is damaged, they can take a photo and contact the seller at once.", "example_zh": "如果個箱爛咗，佢哋可以影張相，即刻聯絡賣家。" },
         { "id": "on-the-way-home", "word": "on the way home", "ipa": "/ɒn ðə ˌweɪ ˈhəʊm/", "pos": "片語", "zh": "喺返屋企路上", "example": "Did I collect it on the first day? Yes, I collected it on the way home, even though I was tired.", "example_zh": "我係咪第一日就去攞？係，我喺返屋企路上順手攞咗，雖然我好攰。", "say": "on the way home" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-26 · Payday Budget",
+      "added": "2026-12-26",
+      "words": [
+        { "id": "payday", "word": "payday", "ipa": "/ˈpeɪdeɪ/", "pos": "名詞", "zh": "出糧日；發薪日", "example": "However, the money does not always last until the next payday.", "example_zh": "不過，啲錢唔係一定夠用到下次出糧。" },
+        { "id": "income", "word": "income", "ipa": "/ˈɪnkʌm/", "pos": "名詞", "zh": "收入", "example": "Rent, transport and household bills take a large part of the monthly income.", "example_zh": "租金、交通同家居帳單佔咗每月收入好大部分。" },
+        { "id": "household-bills", "word": "household bills", "ipa": "/ˌhaʊshəʊld ˈbɪlz/", "pos": "名詞片語", "zh": "家居帳單（水電煤等）", "example": "Rent, transport and household bills take a large part of the monthly income.", "example_zh": "租金、交通同家居帳單佔咗每月收入好大部分。" },
+        { "id": "write-down", "word": "write down", "ipa": "/ˌraɪt ˈdaʊn/", "pos": "動詞片語", "zh": "寫低；記低", "example": "First, the worker writes down fixed costs, such as rent, MTR fares and phone bills.", "example_zh": "首先，打工仔寫低固定開支，例如租金、港鐵車費同電話費。", "accept": [ "writes down", "wrote down" ] },
+        { "id": "amount", "word": "amount", "ipa": "/əˈmaʊnt/", "pos": "名詞", "zh": "數量；金額", "example": "Then the worker moves a small amount into savings before spending on other things.", "example_zh": "然後，打工仔喺使錢買其他嘢之前，先撥一小筆錢入儲蓄。" },
+        { "id": "tempt", "word": "tempt", "ipa": "/tempt/", "pos": "動詞", "zh": "引誘；吸引", "example": "Did I follow the plan for the whole month? Yes, I did, even though Boxing Day sales tempted me.", "example_zh": "我成個月都有跟個計劃嗎？有，雖然節禮日嘅減價吸引我。", "accept": [ "tempted", "tempts" ] },
+        { "id": "boxing-day", "word": "Boxing Day", "ipa": "/ˈbɒksɪŋ deɪ/", "pos": "名詞", "zh": "節禮日（聖誕節翌日，12 月 26 日）", "example": "Did I follow the plan for the whole month? Yes, I did, even though Boxing Day sales tempted me.", "example_zh": "我成個月都有跟個計劃嗎？有，雖然節禮日嘅減價吸引我。" },
+        { "id": "spending-limit", "word": "spending limit", "ipa": "/ˈspendɪŋ ˌlɪmɪt/", "pos": "名詞片語", "zh": "消費上限", "example": "I gave myself a spending limit for holiday shopping, which kept my budget on track.", "example_zh": "我為節日購物俾咗自己一個消費上限，令我嘅預算冇走樣。" },
+        { "id": "holiday-shopping", "word": "holiday shopping", "ipa": "/ˈhɒlədeɪ ˌʃɒpɪŋ/", "pos": "名詞片語", "zh": "節日購物", "example": "I gave myself a spending limit for holiday shopping, which kept my budget on track.", "example_zh": "我為節日購物俾咗自己一個消費上限，令我嘅預算冇走樣。" },
+        { "id": "on-track", "word": "on track", "ipa": "/ɒn ˈtræk/", "pos": "片語", "zh": "按計劃進行；冇走樣", "example": "I gave myself a spending limit for holiday shopping, which kept my budget on track.", "example_zh": "我為節日購物俾咗自己一個消費上限，令我嘅預算冇走樣。", "say": "on track" },
+        { "id": "expenses", "word": "expenses", "ipa": "/ɪkˈspensɪz/", "pos": "名詞（眾數）", "zh": "開支；費用", "example": "Planning a budget also helps adults avoid worrying about sudden expenses.", "example_zh": "計劃預算亦可以幫成人避免擔心突如其來嘅開支。" },
+        { "id": "stressful", "word": "stressful", "ipa": "/ˈstresfl/", "pos": "形容詞", "zh": "令人有壓力嘅", "example": "However, it makes the next payday less stressful for a careful saver.", "example_zh": "不過，對一個細心嘅儲蓄者嚟講，佢會令下次出糧冇咁大壓力。" }
+      ]
     }
   ]
 }
