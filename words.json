@@ -1307,6 +1307,22 @@
         { "id": "expenses", "word": "expenses", "ipa": "/ɪkˈspensɪz/", "pos": "名詞（眾數）", "zh": "開支；費用", "example": "Planning a budget also helps adults avoid worrying about sudden expenses.", "example_zh": "計劃預算亦可以幫成人避免擔心突如其來嘅開支。" },
         { "id": "stressful", "word": "stressful", "ipa": "/ˈstresfl/", "pos": "形容詞", "zh": "令人有壓力嘅", "example": "However, it makes the next payday less stressful for a careful saver.", "example_zh": "不過，對一個細心嘅儲蓄者嚟講，佢會令下次出糧冇咁大壓力。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-27 · Sibling Care Rota",
+      "added": "2026-12-27",
+      "words": [
+        { "id": "sibling", "word": "sibling", "ipa": "/ˈsɪblɪŋ/", "pos": "名詞", "zh": "兄弟姊妹", "example": "One practical choice is to make a simple weekly rota with all the siblings.", "example_zh": "一個實際嘅選擇，係同所有兄弟姊妹一齊訂一個簡單嘅每週輪值表。", "accept": [ "siblings" ] },
+        { "id": "rota", "word": "rota", "ipa": "/ˈrəʊtə/", "pos": "名詞", "zh": "輪值表；輪班表", "example": "Last month my brother, my sister and I tried a rota for our father.", "example_zh": "上個月，我哥哥、家姐同我為爸爸試咗一個輪值表。" },
+        { "id": "role", "word": "role", "ipa": "/rəʊl/", "pos": "名詞", "zh": "角色；職責", "example": "The others may live far away and feel unsure about their own role.", "example_zh": "其他人可能住得遠，唔清楚自己可以擔當咩角色。" },
+        { "id": "task", "word": "task", "ipa": "/tɑːsk/", "pos": "名詞", "zh": "工作；任務", "example": "Then each sibling takes one or two tasks on fixed days of the week.", "example_zh": "然後，每個兄弟姊妹喺每星期固定嘅日子負責一兩項工作。", "accept": [ "tasks" ] },
+        { "id": "fair-share", "word": "fair share", "ipa": "/ˌfeə ˈʃeə/", "pos": "名詞片語", "zh": "公平嘅一份；公平分工", "example": "This plan does not remove every worry, but it lets each person see a fair share.", "example_zh": "呢個計劃唔會消除所有擔心，但可以令每個人都見到公平嘅分工。" },
+        { "id": "family-chat", "word": "family chat", "ipa": "/ˌfæməli ˈtʃæt/", "pos": "名詞片語", "zh": "家庭群組（聊天群組）", "example": "We put the rota in the family chat, which helped us notice the missed task quickly.", "example_zh": "我哋將輪值表放喺家庭群組，令我哋好快發現漏咗嗰項工作。" },
+        { "id": "missed-task", "word": "missed task", "ipa": "/ˌmɪst ˈtɑːsk/", "pos": "名詞片語", "zh": "漏做嘅工作", "example": "We put the rota in the family chat, which helped us notice the missed task quickly.", "example_zh": "我哋將輪值表放喺家庭群組，令我哋好快發現漏咗嗰項工作。" },
+        { "id": "blame", "word": "blame", "ipa": "/bleɪm/", "pos": "動詞", "zh": "責怪；怪責", "example": "I did not blame him, because we moved that task to Wednesday together.", "example_zh": "我冇怪佢，因為我哋一齊將嗰項工作改到星期三。", "accept": [ "blamed", "blames" ] },
+        { "id": "main-carer", "word": "main carer", "ipa": "/ˌmeɪn ˈkeərə/", "pos": "名詞片語", "zh": "主要照顧者", "example": "Sharing care also helps the main carer avoid feeling tired every weekend.", "example_zh": "分工照顧亦可以幫主要照顧者避免每個週末都覺得好攰。" },
+        { "id": "disagreement", "word": "disagreement", "ipa": "/ˌdɪsəˈɡriːmənt/", "pos": "名詞", "zh": "分歧；意見不合", "example": "Of course, a rota does not solve every family disagreement.", "example_zh": "當然，輪值表唔會解決每一個家庭分歧。" }
+      ]
     }
   ]
 }
