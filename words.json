@@ -1323,6 +1323,24 @@
         { "id": "main-carer", "word": "main carer", "ipa": "/ˌmeɪn ˈkeərə/", "pos": "名詞片語", "zh": "主要照顧者", "example": "Sharing care also helps the main carer avoid feeling tired every weekend.", "example_zh": "分工照顧亦可以幫主要照顧者避免每個週末都覺得好攰。" },
         { "id": "disagreement", "word": "disagreement", "ipa": "/ˌdɪsəˈɡriːmənt/", "pos": "名詞", "zh": "分歧；意見不合", "example": "Of course, a rota does not solve every family disagreement.", "example_zh": "當然，輪值表唔會解決每一個家庭分歧。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-28 · Vertical Storage",
+      "added": "2026-12-28",
+      "words": [
+        { "id": "clutter", "word": "clutter", "ipa": "/ˈklʌtə/", "pos": "名詞", "zh": "雜物；凌亂嘅嘢", "example": "When several people live together, clutter can make a room feel cramped.", "example_zh": "幾個人一齊住，雜物可以令間房覺得好逼。" },
+        { "id": "cramped", "word": "cramped", "ipa": "/kræmpt/", "pos": "形容詞", "zh": "逼狹；狹窄", "example": "When several people live together, clutter can make a room feel cramped.", "example_zh": "幾個人一齊住，雜物可以令間房覺得好逼。" },
+        { "id": "spare", "word": "spare", "ipa": "/speə/", "pos": "形容詞", "zh": "後備嘅；多餘嘅", "example": "Where can a family keep spare towels and winter coats in a tiny home?", "example_zh": "喺咁細嘅屋企，一家人可以將後備毛巾同冬天外套放喺邊度呢？" },
+        { "id": "coat", "word": "coat", "ipa": "/kəʊt/", "pos": "名詞", "zh": "外套；大衣", "example": "Where can a family keep spare towels and winter coats in a tiny home?", "example_zh": "喺咁細嘅屋企，一家人可以將後備毛巾同冬天外套放喺邊度呢？", "accept": [ "coats" ] },
+        { "id": "vertical-storage", "word": "vertical storage", "ipa": "/ˈvɜːtɪkl ˈstɔːrɪdʒ/", "pos": "名詞片語", "zh": "垂直收納（向上用牆身空間）", "example": "One practical choice is to use vertical storage, such as tall shelves and wall hooks.", "example_zh": "一個實際嘅選擇，係用垂直收納，例如高身架同牆上掛鈎。" },
+        { "id": "wall-hook", "word": "wall hook", "ipa": "/ˈwɔːl hʊk/", "pos": "名詞片語", "zh": "牆上掛鈎", "example": "One practical choice is to use vertical storage, such as tall shelves and wall hooks.", "example_zh": "一個實際嘅選擇，係用垂直收納，例如高身架同牆上掛鈎。", "accept": [ "wall hooks" ] },
+        { "id": "belongings", "word": "belongings", "ipa": "/bɪˈlɒŋɪŋz/", "pos": "名詞（眾數）", "zh": "個人物品；隨身物品", "example": "First, each person gets one hook or one box for personal belongings.", "example_zh": "首先，每個人有一個掛鈎或者一個箱，放自己嘅物品。" },
+        { "id": "floor-space", "word": "floor space", "ipa": "/ˈflɔː speɪs/", "pos": "名詞片語", "zh": "地面空間", "example": "This plan does not create more floor space, but it lets everyone see where things belong.", "example_zh": "呢個方法唔會變出多啲地面空間，但可以令每個人都知道物件應該放喺邊。" },
+        { "id": "belong", "word": "belong", "ipa": "/bɪˈlɒŋ/", "pos": "動詞", "zh": "屬於（某個位置）；應該放喺", "example": "This plan does not create more floor space, but it lets everyone see where things belong.", "example_zh": "呢個方法唔會變出多啲地面空間，但可以令每個人都知道物件應該放喺邊。" },
+        { "id": "walkway", "word": "walkway", "ipa": "/ˈwɔːkweɪ/", "pos": "名詞", "zh": "通道；行人通道", "example": "Vertical storage also helps a family avoid leaving shoes in the walkway.", "example_zh": "垂直收納亦可以幫一家人避免將鞋留喺通道。" },
+        { "id": "neat", "word": "neat", "ipa": "/niːt/", "pos": "形容詞", "zh": "整齊；企理", "example": "Being neat is easier when every item has a fixed place above the floor.", "example_zh": "每樣物件喺地面以上都有固定位置，保持整齊就容易啲。" },
+        { "id": "rent", "word": "rent", "ipa": "/rent/", "pos": "名詞", "zh": "租金", "example": "Of course, shelves do not solve the high rent in Hong Kong.", "example_zh": "當然，層架唔會解決香港租金高嘅問題。" }
+      ]
     }
   ]
 }
