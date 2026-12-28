@@ -1341,6 +1341,24 @@
         { "id": "neat", "word": "neat", "ipa": "/niːt/", "pos": "形容詞", "zh": "整齊；企理", "example": "Being neat is easier when every item has a fixed place above the floor.", "example_zh": "每樣物件喺地面以上都有固定位置，保持整齊就容易啲。" },
         { "id": "rent", "word": "rent", "ipa": "/rent/", "pos": "名詞", "zh": "租金", "example": "Of course, shelves do not solve the high rent in Hong Kong.", "example_zh": "當然，層架唔會解決香港租金高嘅問題。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-29 · Charity Book Sale",
+      "added": "2026-12-29",
+      "words": [
+        { "id": "charity", "word": "charity", "ipa": "/ˈtʃærəti/", "pos": "名詞", "zh": "慈善；慈善機構", "example": "Many community groups in Hong Kong hold a charity book sale at the weekend.", "example_zh": "香港好多社區團體都會喺週末搞慈善義賣書攤。" },
+        { "id": "book-sale", "word": "book sale", "ipa": "/ˈbʊk seɪl/", "pos": "名詞片語", "zh": "義賣書；售書活動", "example": "Many community groups in Hong Kong hold a charity book sale at the weekend.", "example_zh": "香港好多社區團體都會喺週末搞慈善義賣書攤。" },
+        { "id": "donate", "word": "donate", "ipa": "/dəʊˈneɪt/", "pos": "動詞", "zh": "捐出；捐贈", "example": "Neighbours donate second-hand books, and volunteers sort them on long tables.", "example_zh": "街坊捐出二手書，義工就喺長枱上面將啲書分類。" },
+        { "id": "second-hand", "word": "second-hand", "ipa": "/ˌsekəndˈhænd/", "pos": "形容詞", "zh": "二手嘅", "example": "Neighbours donate second-hand books, and volunteers sort them on long tables.", "example_zh": "街坊捐出二手書，義工就喺長枱上面將啲書分類。", "accept": [ "second hand", "secondhand" ] },
+        { "id": "price-tag", "word": "price tag", "ipa": "/ˈpraɪs tæɡ/", "pos": "名詞片語", "zh": "價錢牌", "example": "First, volunteers check each book and put a small price tag inside the cover.", "example_zh": "首先，義工檢查每一本書，喺封面入面貼一張細細嘅價錢牌。", "accept": [ "price tags" ] },
+        { "id": "cover", "word": "cover", "ipa": "/ˈkʌvə/", "pos": "名詞", "zh": "封面；書皮", "example": "First, volunteers check each book and put a small price tag inside the cover.", "example_zh": "首先，義工檢查每一本書，喺封面入面貼一張細細嘅價錢牌。" },
+        { "id": "arrange", "word": "arrange", "ipa": "/əˈreɪndʒ/", "pos": "動詞", "zh": "擺好；排列；安排", "example": "Then they arrange the books by topic, such as stories, cooking and children's books.", "example_zh": "然後，佢哋按主題擺好啲書，例如故事、煮食同兒童書。" },
+        { "id": "community-hall", "word": "community hall", "ipa": "/kəˈmjuːnəti hɔːl/", "pos": "名詞片語", "zh": "社區會堂", "example": "Last Sunday I helped at a charity stall outside the community hall.", "example_zh": "上個星期日，我喺社區會堂外面嘅慈善攤檔幫手。" },
+        { "id": "price-list", "word": "price list", "ipa": "/ˈpraɪs lɪst/", "pos": "名詞片語", "zh": "價目表", "example": "An older volunteer showed me the price list, which helped me work faster.", "example_zh": "一位年長啲嘅義工俾我睇價目表，令我做得快啲。" },
+        { "id": "buyer", "word": "buyer", "ipa": "/ˈbaɪə/", "pos": "名詞", "zh": "買家", "example": "Being patient is useful when a buyer asks the same question twice.", "example_zh": "買家問同一條問題兩次嘅時候，有耐性係有用嘅。", "accept": [ "buyers" ] },
+        { "id": "friendly", "word": "friendly", "ipa": "/ˈfrendli/", "pos": "形容詞", "zh": "友善；親切", "example": "Volunteers greet each buyer with a smile, making the stall feel friendly.", "example_zh": "義工笑住招呼每一位買家，令個攤檔令人覺得親切。" },
+        { "id": "smile", "word": "smile", "ipa": "/smaɪl/", "pos": "名詞", "zh": "微笑", "example": "Volunteers greet each buyer with a smile, making the stall feel friendly.", "example_zh": "義工笑住招呼每一位買家，令個攤檔令人覺得親切。" }
+      ]
     }
   ]
 }
