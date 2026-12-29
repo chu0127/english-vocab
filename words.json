@@ -1359,6 +1359,24 @@
         { "id": "friendly", "word": "friendly", "ipa": "/ˈfrendli/", "pos": "形容詞", "zh": "友善；親切", "example": "Volunteers greet each buyer with a smile, making the stall feel friendly.", "example_zh": "義工笑住招呼每一位買家，令個攤檔令人覺得親切。" },
         { "id": "smile", "word": "smile", "ipa": "/smaɪl/", "pos": "名詞", "zh": "微笑", "example": "Volunteers greet each buyer with a smile, making the stall feel friendly.", "example_zh": "義工笑住招呼每一位買家，令個攤檔令人覺得親切。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-30 · Refill Shops",
+      "added": "2026-12-30",
+      "words": [
+        { "id": "laundry-detergent", "word": "laundry detergent", "ipa": "/ˈlɔːndri dɪˈtɜːdʒənt/", "pos": "名詞片語", "zh": "洗衣液；洗衣粉", "example": "When a family finishes its laundry detergent, it often throws the empty bottle away.", "example_zh": "一個家庭用完洗衣液之後，通常會將空樽掉咗。" },
+        { "id": "break-down", "word": "break down", "ipa": "/breɪk daʊn/", "pos": "動詞片語", "zh": "分解", "example": "Plastic takes a very long time to break down, causing serious harm to the environment.", "example_zh": "塑膠需要好長時間先會分解，對環境造成嚴重傷害。", "accept": [ "breaks down", "broke down" ] },
+        { "id": "dispenser", "word": "dispenser", "ipa": "/dɪˈspensə/", "pos": "名詞", "zh": "分注器；分配器", "example": "Some neighbourhood shops let customers refill their bottles from large dispensers.", "example_zh": "一啲街坊舖讓顧客用大型分注器，為自己嘅樽補充用品。", "accept": [ "dispensers" ] },
+        { "id": "liquid-soap", "word": "liquid soap", "ipa": "/ˈlɪkwɪd səʊp/", "pos": "名詞片語", "zh": "梘液；洗手液", "example": "These dispensers hold detergent, liquid soap and shampoo, which many families use every week.", "example_zh": "呢啲分注器裝住洗衣液、梘液同洗頭水，好多家庭每個星期都會用到。" },
+        { "id": "shampoo", "word": "shampoo", "ipa": "/ʃæmˈpuː/", "pos": "名詞", "zh": "洗頭水", "example": "These dispensers hold detergent, liquid soap and shampoo, which many families use every week.", "example_zh": "呢啲分注器裝住洗衣液、梘液同洗頭水，好多家庭每個星期都會用到。" },
+        { "id": "run-low", "word": "run low", "ipa": "/rʌn ləʊ/", "pos": "動詞片語", "zh": "就嚟用晒；存量減少", "example": "Every Saturday, I check which cleaning products are running low at home.", "example_zh": "每個星期六，我都會檢查屋企邊啲清潔用品就嚟用晒。", "accept": [ "running low" ] },
+        { "id": "thoroughly", "word": "thoroughly", "ipa": "/ˈθʌrəli/", "pos": "副詞", "zh": "徹底地；完全地", "example": "When a bottle is empty, I wash it thoroughly and let it dry.", "example_zh": "個樽用完之後，我會將佢洗乾淨，然後讓佢乾透。" },
+        { "id": "quantity", "word": "quantity", "ipa": "/ˈkwɒntəti/", "pos": "名詞", "zh": "數量；份量", "example": "I did not buy a huge amount, because we only needed a small quantity.", "example_zh": "我冇買好多，因為我哋淨係需要少量。" },
+        { "id": "economical", "word": "economical", "ipa": "/ˌiːkəˈnɒmɪkəl/", "pos": "形容詞", "zh": "慳錢嘅；經濟嘅", "example": "Buying the right quantity helps me avoid wasting household products, making my shopping more economical.", "example_zh": "買適量嘅用品，幫我避免浪費家居用品，令我買嘢更加慳錢。" },
+        { "id": "loose", "word": "loose", "ipa": "/luːs/", "pos": "形容詞", "zh": "散裝嘅；冇預先包裝嘅", "example": "My local supermarket does not sell loose liquid soap, but another shop nearby does.", "example_zh": "我附近嘅超市唔賣散裝梘液，但附近另一間舖有賣。" },
+        { "id": "sturdy", "word": "sturdy", "ipa": "/ˈstɜːdi/", "pos": "形容詞", "zh": "堅固嘅；耐用嘅", "example": "My family now keeps reusing sturdy bottles, leading to less rubbish in our flat.", "example_zh": "我屋企而家一直重複使用堅固嘅樽，令我哋屋企少咗垃圾。" },
+        { "id": "run-out", "word": "run out", "ipa": "/rʌn aʊt/", "pos": "動詞片語", "zh": "用完；耗盡", "example": "Consider trying a refill shop the next time your cleaning products run out.", "example_zh": "下次你用晒清潔用品嘅時候，可以考慮試吓去補充裝商店。", "accept": [ "runs out", "ran out" ] }
+      ]
     }
   ]
 }
