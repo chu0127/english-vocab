@@ -1377,6 +1377,24 @@
         { "id": "sturdy", "word": "sturdy", "ipa": "/ˈstɜːdi/", "pos": "形容詞", "zh": "堅固嘅；耐用嘅", "example": "My family now keeps reusing sturdy bottles, leading to less rubbish in our flat.", "example_zh": "我屋企而家一直重複使用堅固嘅樽，令我哋屋企少咗垃圾。" },
         { "id": "run-out", "word": "run out", "ipa": "/rʌn aʊt/", "pos": "動詞片語", "zh": "用完；耗盡", "example": "Consider trying a refill shop the next time your cleaning products run out.", "example_zh": "下次你用晒清潔用品嘅時候，可以考慮試吓去補充裝商店。", "accept": [ "runs out", "ran out" ] }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2026-12-31 · Recycling Old Clothes",
+      "added": "2026-12-31",
+      "words": [
+        { "id": "accumulate", "word": "accumulate", "ipa": "/əˈkjuːmjəleɪt/", "pos": "動詞", "zh": "積聚；愈積愈多", "example": "During the year, clothes we rarely wear accumulate, especially shirts that no longer fit us.", "example_zh": "一年落嚟，我哋好少着嘅衫會愈積愈多，特別係已經着唔啱身嘅恤衫。" },
+        { "id": "unwanted", "word": "unwanted", "ipa": "/ˌʌnˈwɒntɪd/", "pos": "形容詞", "zh": "唔需要嘅；唔要嘅", "example": "What can we do with these unwanted items instead of throwing them away?", "example_zh": "我哋可以點樣處理呢啲唔要嘅物品，而唔係直接掉咗佢哋呢？" },
+        { "id": "stain", "word": "stain", "ipa": "/steɪn/", "pos": "名詞", "zh": "污漬；污跡", "example": "We start by checking each item for loose buttons, small tears and stains.", "example_zh": "我哋會先檢查每件衣物有冇鬆脫嘅鈕扣、細小破洞同污漬。", "accept": [ "stains" ] },
+        { "id": "mend", "word": "mend", "ipa": "/mend/", "pos": "動詞", "zh": "修補；縫補", "example": "My wife prefers mending a shirt if the damage is minor, extending its useful life.", "example_zh": "如果損壞唔嚴重，我太太比較鍾意修補件恤衫，延長佢可以使用嘅時間。", "accept": [ "mending" ] },
+        { "id": "indefinitely", "word": "indefinitely", "ipa": "/ɪnˈdefɪnətli/", "pos": "副詞", "zh": "無限期地", "example": "Although some jackets bring back fond memories, we cannot keep everything indefinitely.", "example_zh": "雖然有啲外套會勾起美好回憶，我哋都唔可能永遠保留所有嘢。" },
+        { "id": "faded", "word": "faded", "ipa": "/ˈfeɪdɪd/", "pos": "形容詞", "zh": "褪咗色嘅", "example": "Last week, we found several faded T-shirts and a pair of worn-out trousers.", "example_zh": "上星期，我哋搵到幾件褪色嘅 T 恤，同埋一條着到殘晒嘅長褲。" },
+        { "id": "worn-out", "word": "worn-out", "ipa": "/ˌwɔːnˈaʊt/", "pos": "形容詞", "zh": "用到殘舊嘅", "example": "Last week, we found several faded T-shirts and a pair of worn-out trousers.", "example_zh": "上星期，我哋搵到幾件褪色嘅 T 恤，同埋一條着到殘晒嘅長褲。" },
+        { "id": "textile", "word": "textile", "ipa": "/ˈtekstaɪl/", "pos": "名詞", "zh": "紡織品；布料", "example": "She explained that some old textiles become new fibres, which manufacturers use to make other products.", "example_zh": "佢解釋，一啲舊紡織品會變成新纖維，製造商會用呢啲纖維製造其他產品。", "accept": [ "textiles" ] },
+        { "id": "fibre", "word": "fibre", "ipa": "/ˈfaɪbə/", "pos": "名詞", "zh": "纖維", "example": "Recycling saves raw materials when recovered fibres replace new ones.", "example_zh": "當回收得嚟嘅纖維取代新纖維時，回收就可以節省原材料。", "accept": [ "fibres" ] },
+        { "id": "hand-over", "word": "hand over", "ipa": "/ˌhænd ˈəʊvə/", "pos": "動詞片語", "zh": "交出；移交", "example": "We did not hand over our damaged raincoat, because we wanted to ask another service about it first.", "example_zh": "我哋冇交出爛咗嘅雨褸，因為我哋想先問吓另一項服務。", "accept": [ "handed over" ] },
+        { "id": "selective", "word": "selective", "ipa": "/sɪˈlektɪv/", "pos": "形容詞", "zh": "有選擇性嘅", "example": "Being selective about new purchases also helps us avoid creating more waste.", "example_zh": "買新嘢時揀得仔細啲，亦可以幫我哋避免製造更多廢物。" },
+        { "id": "worthwhile", "word": "worthwhile", "ipa": "/ˌwɜːθˈwaɪl/", "pos": "形容詞", "zh": "值得做嘅", "example": "Even though recycling cannot solve every problem, it remains a worthwhile part of everyday life.", "example_zh": "雖然回收解決唔到所有問題，佢仍然係日常生活入面值得做嘅一部分。" }
+      ]
     }
   ]
 }
