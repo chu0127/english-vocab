@@ -1395,6 +1395,23 @@
         { "id": "selective", "word": "selective", "ipa": "/sɪˈlektɪv/", "pos": "形容詞", "zh": "有選擇性嘅", "example": "Being selective about new purchases also helps us avoid creating more waste.", "example_zh": "買新嘢時揀得仔細啲，亦可以幫我哋避免製造更多廢物。" },
         { "id": "worthwhile", "word": "worthwhile", "ipa": "/ˌwɜːθˈwaɪl/", "pos": "形容詞", "zh": "值得做嘅", "example": "Even though recycling cannot solve every problem, it remains a worthwhile part of everyday life.", "example_zh": "雖然回收解決唔到所有問題，佢仍然係日常生活入面值得做嘅一部分。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2027-01-01 · New Year Resolution",
+      "added": "2027-01-01",
+      "words": [
+        { "id": "resolution", "word": "resolution", "ipa": "/ˌrezəˈluːʃn/", "pos": "名詞", "zh": "新年願望；決定", "example": "On New Year's Day, many people in Hong Kong write resolutions for the coming year.", "example_zh": "元旦當日，好多香港人都會為嚟緊一年寫低新年願望。", "accept": [ "resolutions" ] },
+        { "id": "coming-year", "word": "coming year", "ipa": "/ˌkʌmɪŋ ˈjɪə/", "pos": "名詞片語", "zh": "來年；嚟緊一年", "example": "On New Year's Day, many people in Hong Kong write resolutions for the coming year.", "example_zh": "元旦當日，好多香港人都會為嚟緊一年寫低新年願望。" },
+        { "id": "ambitious", "word": "ambitious", "ipa": "/æmˈbɪʃəs/", "pos": "形容詞", "zh": "雄心勃勃嘅；目標好大嘅", "example": "How long do these ambitious plans usually last?", "example_zh": "呢啲雄心勃勃嘅計劃通常維持到幾耐呢？" },
+        { "id": "specific", "word": "specific", "ipa": "/spəˈsɪfɪk/", "pos": "形容詞", "zh": "具體嘅；明確嘅", "example": "The target is specific, so I can easily see whether I have kept it.", "example_zh": "呢個目標好具體，所以我可以好容易睇到自己有冇做到。" },
+        { "id": "target", "word": "target", "ipa": "/ˈtɑːɡɪt/", "pos": "名詞", "zh": "目標", "example": "I do not set a target that depends on perfect weather or a free evening.", "example_zh": "我唔會定一個要靠完美天氣或者有空閒夜晚先做到嘅目標。" },
+        { "id": "look-back-on", "word": "look back on", "ipa": "/ˌlʊk ˈbæk ɒn/", "pos": "動詞片語", "zh": "回顧", "example": "Every Sunday evening, my wife and I look back on the week together.", "example_zh": "每個星期日晚上，我同太太會一齊回顧呢個星期。" },
+        { "id": "start-again", "word": "start again", "ipa": "/ˌstɑːt əˈɡen/", "pos": "動詞片語", "zh": "重新開始", "example": "I simply start again the next evening, allowing one missed day to stay small.", "example_zh": "我只係第二晚重新開始，唔俾漏咗嘅一日變成大事。" },
+        { "id": "modest", "word": "modest", "ipa": "/ˈmɒdɪst/", "pos": "形容詞", "zh": "唔大嘅；樸實嘅；謙虛嘅", "example": "Although a small habit looks modest, it is easier to repeat than a sudden change.", "example_zh": "雖然一個細小嘅習慣睇落好普通，但佢比突然改變更容易重複做到。" },
+        { "id": "at-once", "word": "at once", "ipa": "/ət ˈwʌns/", "pos": "副詞片語", "zh": "即刻；一次過", "example": "Even though one resolution cannot change everything at once, it can build a steady routine.", "example_zh": "雖然一個願望唔能夠一次過改變所有嘢，但佢可以建立一個穩定嘅日常習慣。" },
+        { "id": "beyond", "word": "beyond", "ipa": "/bɪˈjɒnd/", "pos": "介詞", "zh": "超過；喺……之後", "example": "What will you choose if you want a habit that lasts beyond the first week of January?", "example_zh": "如果你想要一個撐得過一月第一個星期嘅習慣，你會揀咩呢？" },
+        { "id": "stick-to", "word": "stick to", "ipa": "/ˈstɪk tuː/", "pos": "動詞片語", "zh": "堅持；遵守", "example": "Start with one clear action, and stick to it before you add another.", "example_zh": "由一個清楚嘅行動開始，堅持做到，然後先加另一個。" }
+      ]
     }
   ]
 }
