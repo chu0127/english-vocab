@@ -1412,6 +1412,24 @@
         { "id": "beyond", "word": "beyond", "ipa": "/bɪˈjɒnd/", "pos": "介詞", "zh": "超過；喺……之後", "example": "What will you choose if you want a habit that lasts beyond the first week of January?", "example_zh": "如果你想要一個撐得過一月第一個星期嘅習慣，你會揀咩呢？" },
         { "id": "stick-to", "word": "stick to", "ipa": "/ˈstɪk tuː/", "pos": "動詞片語", "zh": "堅持；遵守", "example": "Start with one clear action, and stick to it before you add another.", "example_zh": "由一個清楚嘅行動開始，堅持做到，然後先加另一個。" }
       ]
+    },
+    {
+      "lesson": "每日文章 · 2027-01-02 · Sharing Estate Chargers",
+      "added": "2027-01-02",
+      "words": [
+        { "id": "housing-estate", "word": "housing estate", "ipa": "/ˈhaʊzɪŋ ɪˌsteɪt/", "pos": "名詞片語", "zh": "屋苑；住宅邨", "example": "My cousin Ken drives an electric taxi and parks it in our housing estate every night.", "example_zh": "我嘅表親 Ken 開電動的士，每晚都將架車泊喺我哋屋苑。", "accept": [ "housing estates" ] },
+        { "id": "exhaust-fumes", "word": "exhaust fumes", "ipa": "/ɪɡˈzɔːst fjuːmz/", "pos": "名詞片語", "zh": "（車輛）廢氣", "example": "Electricity powers his taxi, which does not produce exhaust fumes on the road.", "example_zh": "佢架的士用電驅動，喺路上唔會排放廢氣。" },
+        { "id": "underground", "word": "underground", "ipa": "/ˈʌndəɡraʊnd/", "pos": "形容詞", "zh": "地下嘅", "example": "He prefers using the four shared chargers in the underground car park.", "example_zh": "佢寧願用地庫停車場入面四個共用嘅充電設施。" },
+        { "id": "occupy", "word": "occupy", "ipa": "/ˈɒkjʊpaɪ/", "pos": "動詞", "zh": "佔用；霸住", "example": "Last autumn, some drivers occupied these spaces even after their cars had finished charging.", "example_zh": "舊年秋天，有啲司機叉完電之後仍然霸住呢啲車位。", "accept": [ "occupied" ] },
+        { "id": "argue", "word": "argue", "ipa": "/ˈɑːɡjuː/", "pos": "動詞", "zh": "爭拗；爭論", "example": "Ken did not argue with them, but the long waits made him finish work later.", "example_zh": "Ken 冇同佢哋爭拗，不過等咗咁耐令佢遲咗收工。" },
+        { "id": "propose", "word": "propose", "ipa": "/prəˈpəʊz/", "pos": "動詞", "zh": "提議；建議", "example": "At an owners' meeting, Ken decided to propose moving cars as soon as charging ended.", "example_zh": "喺一次業主會議上，Ken 決定提議車一叉完電就即刻移走。" },
+        { "id": "vacant", "word": "vacant", "ipa": "/ˈveɪkənt/", "pos": "形容詞", "zh": "空置嘅；有空位嘅", "example": "The management office also installed a screen near the entrance, which shows whether each charger is vacant.", "example_zh": "管理處亦喺入口附近裝咗個屏幕，顯示每個充電設施係咪有空位。" },
+        { "id": "receive", "word": "receive", "ipa": "/rɪˈsiːv/", "pos": "動詞", "zh": "收到；接收", "example": "Drivers now receive a message when their cars are fully charged.", "example_zh": "而家司機架車叉滿電嗰陣，佢哋會收到訊息。" },
+        { "id": "apply", "word": "apply", "ipa": "/əˈplaɪ/", "pos": "動詞", "zh": "實行；應用（規則）", "example": "The office listened to their views and did not apply this rule after midnight.", "example_zh": "管理處聽咗佢哋嘅意見，決定午夜之後唔實行呢條規則。" },
+        { "id": "plug-in", "word": "plug in", "ipa": "/ˌplʌɡ ˈɪn/", "pos": "動詞片語", "zh": "插上電源；接上電源", "example": "Usually, he waits only a few minutes before he plugs in the cable.", "example_zh": "通常佢只係等幾分鐘，就可以插線叉電。", "accept": [ "plugs in" ] },
+        { "id": "harmful", "word": "harmful", "ipa": "/ˈhɑːmfəl/", "pos": "形容詞", "zh": "有害嘅", "example": "Electric vehicles reduce harmful gases on the streets, so they can improve the air near our homes.", "example_zh": "電動車減少街上嘅有害氣體，所以可以改善我哋住家附近嘅空氣。" },
+        { "id": "existing", "word": "existing", "ipa": "/ɪɡˈzɪstɪŋ/", "pos": "形容詞", "zh": "現有嘅", "example": "Even though our estate cannot provide a charger for every car yet, fair rules make the existing ones more useful.", "example_zh": "雖然我哋屋苑暫時未可以為每架車提供充電設施，但公平嘅規則令現有嘅設施更有用。" }
+      ]
     }
   ]
 }
